@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_cake_with_candle", "textures": {"bottom": "zuckerwars:block/sim/cake_bottom", "candle": "zuckerwars:block/sim/white_candle_lit", "particle": "zuckerwars:block/sim/cake_side", "side": "zuckerwars:block/sim/cake_side", "top": "zuckerwars:block/sim/cake_top"}}

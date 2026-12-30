@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/warped_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/warped_planks"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/warped_slab_top"
+    }
+  }
+}

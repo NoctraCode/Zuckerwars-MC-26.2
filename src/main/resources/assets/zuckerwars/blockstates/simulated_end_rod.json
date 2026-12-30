@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "zuckerwars:block/sim/end_rod",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "zuckerwars:block/sim/end_rod",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/end_rod",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/end_rod",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "zuckerwars:block/sim/end_rod"
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/end_rod",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

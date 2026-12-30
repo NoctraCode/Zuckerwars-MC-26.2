@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "zuckerwars:block/sim/amethyst_block"
+    }
+  }
+}

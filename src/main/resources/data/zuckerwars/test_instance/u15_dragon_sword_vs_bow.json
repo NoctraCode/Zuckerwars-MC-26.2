@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u15_dragon_sword_vs_bow",
+  "environment": "zuckerwars:update3",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

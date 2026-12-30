@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u14_map_range",
+  "environment": "zuckerwars:update3",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

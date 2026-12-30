@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u4_config_split",
+  "environment": "zuckerwars:update4",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u11b_deck_sync",
+  "environment": "zuckerwars:update3",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

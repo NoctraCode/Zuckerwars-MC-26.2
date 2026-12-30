@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u3_config_clamping",
+  "environment": "zuckerwars:update3",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

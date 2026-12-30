@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "zuckerwars:block/sim/light_00"
+    },
+    "level=1": {
+      "model": "zuckerwars:block/sim/light_01"
+    },
+    "level=10": {
+      "model": "zuckerwars:block/sim/light_10"
+    },
+    "level=11": {
+      "model": "zuckerwars:block/sim/light_11"
+    },
+    "level=12": {
+      "model": "zuckerwars:block/sim/light_12"
+    },
+    "level=13": {
+      "model": "zuckerwars:block/sim/light_13"
+    },
+    "level=14": {
+      "model": "zuckerwars:block/sim/light_14"
+    },
+    "level=15": {
+      "model": "zuckerwars:block/sim/light_15"
+    },
+    "level=2": {
+      "model": "zuckerwars:block/sim/light_02"
+    },
+    "level=3": {
+      "model": "zuckerwars:block/sim/light_03"
+    },
+    "level=4": {
+      "model": "zuckerwars:block/sim/light_04"
+    },
+    "level=5": {
+      "model": "zuckerwars:block/sim/light_05"
+    },
+    "level=6": {
+      "model": "zuckerwars:block/sim/light_06"
+    },
+    "level=7": {
+      "model": "zuckerwars:block/sim/light_07"
+    },
+    "level=8": {
+      "model": "zuckerwars:block/sim/light_08"
+    },
+    "level=9": {
+      "model": "zuckerwars:block/sim/light_09"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "zuckerwars:block/sim/purple_candle_cake"
+    },
+    "lit=true": {
+      "model": "zuckerwars:block/sim/purple_candle_cake_lit"
+    }
+  }
+}

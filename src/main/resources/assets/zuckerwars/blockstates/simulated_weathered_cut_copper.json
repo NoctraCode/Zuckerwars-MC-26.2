@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "zuckerwars:block/sim/weathered_cut_copper"
+    }
+  }
+}

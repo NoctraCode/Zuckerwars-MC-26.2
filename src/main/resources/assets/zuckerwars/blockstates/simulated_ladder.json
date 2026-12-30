@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "zuckerwars:block/sim/ladder",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/ladder"
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/ladder",
+      "y": 270
+    }
+  }
+}

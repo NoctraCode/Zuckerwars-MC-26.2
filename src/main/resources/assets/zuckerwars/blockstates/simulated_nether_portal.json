@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "zuckerwars:block/sim/nether_portal_ns"
+    },
+    "axis=z": {
+      "model": "zuckerwars:block/sim/nether_portal_ew"
+    }
+  }
+}

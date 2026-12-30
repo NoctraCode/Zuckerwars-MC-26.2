@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "zuckerwars:block/sim/jack_o_lantern",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/jack_o_lantern"
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/jack_o_lantern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/jack_o_lantern",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "zuckerwars:block/ai_sentry_cannon"
+    },
+    "powered=true": {
+      "model": "zuckerwars:block/ai_sentry_cannon"
+    }
+  }
+}

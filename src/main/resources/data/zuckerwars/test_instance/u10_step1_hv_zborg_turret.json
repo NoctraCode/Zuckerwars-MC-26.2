@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u10_step1_hv_zborg_turret",
+  "environment": "zuckerwars:update3",
+  "structure": "minecraft:empty",
+  "max_ticks": 60
+}

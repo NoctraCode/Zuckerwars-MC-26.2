@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u6_satellite",
+  "environment": "zuckerwars:update6_satellite",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

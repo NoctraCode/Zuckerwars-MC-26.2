@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zuckerwars:block/sim/large_fern_bottom"
+    },
+    "half=upper": {
+      "model": "zuckerwars:block/sim/large_fern_top"
+    }
+  }
+}

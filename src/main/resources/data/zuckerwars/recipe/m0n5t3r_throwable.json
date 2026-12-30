@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "C": "zuckerwars:m0n5t3r"
+  },
+  "result": {
+    "id": "zuckerwars:m0n5t3r_throwable",
+    "count": 1
+  }
+}

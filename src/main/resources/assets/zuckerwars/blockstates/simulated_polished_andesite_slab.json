@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/polished_andesite_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/polished_andesite"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/polished_andesite_slab_top"
+    }
+  }
+}

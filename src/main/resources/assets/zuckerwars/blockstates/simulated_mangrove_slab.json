@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/mangrove_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/mangrove_planks"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/mangrove_slab_top"
+    }
+  }
+}

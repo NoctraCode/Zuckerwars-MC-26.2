@@ -1,0 +1,524 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.scu_airship_galleon.idle": {
+      "loop": true,
+      "animation_length": 4.0,
+      "bones": {
+        "hull": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "2.0": [
+              0,
+              2.5,
+              0
+            ],
+            "4.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "4.0": [
+              0,
+              0,
+              360
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "4.0": [
+              0,
+              0,
+              -360
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.move_forward": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              -1.2,
+              0,
+              0
+            ],
+            "0.5": [
+              -1.6,
+              0,
+              0
+            ],
+            "1.0": [
+              -1.2,
+              0,
+              0
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              720
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -720
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.move_up": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              3.5,
+              0,
+              0
+            ],
+            "1.0": [
+              3.5,
+              0,
+              0
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              720
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -720
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.move_down": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              -3.5,
+              0,
+              0
+            ],
+            "1.0": [
+              -3.5,
+              0,
+              0
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              360
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -360
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.turn_left": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              3.0
+            ],
+            "1.0": [
+              0,
+              0,
+              3.0
+            ]
+          }
+        },
+        "rudder": {
+          "rotation": {
+            "0.0": [
+              0,
+              22,
+              0
+            ],
+            "1.0": [
+              0,
+              22,
+              0
+            ]
+          }
+        },
+        "helm_wheel": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -45
+            ],
+            "1.0": [
+              0,
+              0,
+              -45
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              360
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -720
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.turn_right": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -3.0
+            ],
+            "1.0": [
+              0,
+              0,
+              -3.0
+            ]
+          }
+        },
+        "rudder": {
+          "rotation": {
+            "0.0": [
+              0,
+              -22,
+              0
+            ],
+            "1.0": [
+              0,
+              -22,
+              0
+            ]
+          }
+        },
+        "helm_wheel": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              45
+            ],
+            "1.0": [
+              0,
+              0,
+              45
+            ]
+          }
+        },
+        "propeller_left": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              720
+            ]
+          }
+        },
+        "propeller_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -360
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.hit_shake": {
+      "loop": false,
+      "animation_length": 0.4,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.1": [
+              1.5,
+              0,
+              2.2
+            ],
+            "0.2": [
+              -1.2,
+              0,
+              -2.0
+            ],
+            "0.3": [
+              0.6,
+              0,
+              1.0
+            ],
+            "0.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.damage_low": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              1.2
+            ],
+            "1.0": [
+              0,
+              0,
+              -1.2
+            ],
+            "2.0": [
+              0,
+              0,
+              1.2
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.damage_critical": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "hull": {
+          "rotation": {
+            "0.0": [
+              -2.0,
+              0,
+              3.5
+            ],
+            "0.6": [
+              -2.5,
+              0,
+              -2.5
+            ],
+            "1.2": [
+              -2.0,
+              0,
+              3.5
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.ramp_closed": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "ramp": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.ramp_lower": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.0,
+      "bones": {
+        "ramp": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              130
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.ramp_open": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "ramp": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              130
+            ],
+            "0.5": [
+              0,
+              0,
+              130
+            ]
+          }
+        }
+      }
+    },
+    "animation.scu_airship_galleon.ramp_raise": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.0,
+      "bones": {
+        "ramp": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              130
+            ],
+            "1.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

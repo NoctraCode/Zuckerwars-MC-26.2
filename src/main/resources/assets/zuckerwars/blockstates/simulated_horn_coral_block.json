@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "zuckerwars:block/sim/horn_coral_block"
+    }
+  }
+}

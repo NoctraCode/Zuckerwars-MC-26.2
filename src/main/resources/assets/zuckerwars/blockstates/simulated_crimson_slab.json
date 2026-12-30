@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/crimson_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/crimson_planks"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/crimson_slab_top"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "zuckerwars:block/sim/chipped_anvil",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/chipped_anvil",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/chipped_anvil"
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/chipped_anvil",
+      "y": 90
+    }
+  }
+}

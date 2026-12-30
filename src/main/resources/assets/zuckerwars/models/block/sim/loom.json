@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/orientable_with_bottom", "textures": {"bottom": "zuckerwars:block/sim/loom_bottom", "front": "zuckerwars:block/sim/loom_front", "side": "zuckerwars:block/sim/loom_side", "top": "zuckerwars:block/sim/loom_top"}}

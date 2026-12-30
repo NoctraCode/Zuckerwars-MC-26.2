@@ -1,0 +1,208 @@
+{
+  "variants": {
+    "eggs=1,hatch=0": [
+      {
+        "model": "zuckerwars:block/sim/turtle_egg"
+      },
+      {
+        "model": "zuckerwars:block/sim/turtle_egg",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/turtle_egg",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/turtle_egg",
+        "y": 270
+      }
+    ],
+    "eggs=1,hatch=1": [
+      {
+        "model": "zuckerwars:block/sim/slightly_cracked_turtle_egg"
+      },
+      {
+        "model": "zuckerwars:block/sim/slightly_cracked_turtle_egg",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/slightly_cracked_turtle_egg",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/slightly_cracked_turtle_egg",
+        "y": 270
+      }
+    ],
+    "eggs=1,hatch=2": [
+      {
+        "model": "zuckerwars:block/sim/very_cracked_turtle_egg"
+      },
+      {
+        "model": "zuckerwars:block/sim/very_cracked_turtle_egg",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/very_cracked_turtle_egg",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/very_cracked_turtle_egg",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=0": [
+      {
+        "model": "zuckerwars:block/sim/two_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/two_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/two_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/two_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=1": [
+      {
+        "model": "zuckerwars:block/sim/two_slightly_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/two_slightly_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/two_slightly_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/two_slightly_cracked_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=2": [
+      {
+        "model": "zuckerwars:block/sim/two_very_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/two_very_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/two_very_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/two_very_cracked_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=0": [
+      {
+        "model": "zuckerwars:block/sim/three_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/three_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/three_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/three_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=1": [
+      {
+        "model": "zuckerwars:block/sim/three_slightly_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/three_slightly_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/three_slightly_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/three_slightly_cracked_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=2": [
+      {
+        "model": "zuckerwars:block/sim/three_very_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/three_very_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/three_very_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/three_very_cracked_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=0": [
+      {
+        "model": "zuckerwars:block/sim/four_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/four_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/four_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/four_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=1": [
+      {
+        "model": "zuckerwars:block/sim/four_slightly_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/four_slightly_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/four_slightly_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/four_slightly_cracked_turtle_eggs",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=2": [
+      {
+        "model": "zuckerwars:block/sim/four_very_cracked_turtle_eggs"
+      },
+      {
+        "model": "zuckerwars:block/sim/four_very_cracked_turtle_eggs",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/four_very_cracked_turtle_eggs",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/four_very_cracked_turtle_eggs",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "zuckerwars:item/high_voltage_ai_sentry_turret"
+  }
+}

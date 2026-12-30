@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zuckerwars:block/sim/peony_bottom"
+    },
+    "half=upper": {
+      "model": "zuckerwars:block/sim/peony_top"
+    }
+  }
+}

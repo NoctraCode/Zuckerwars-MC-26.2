@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_bed_foot", "textures": {"east": "zuckerwars:block/sim/black_bed_foot_east", "south": "zuckerwars:block/sim/black_bed_foot_south", "up": "zuckerwars:block/sim/black_bed_foot_up", "west": "zuckerwars:block/sim/black_bed_foot_west"}}

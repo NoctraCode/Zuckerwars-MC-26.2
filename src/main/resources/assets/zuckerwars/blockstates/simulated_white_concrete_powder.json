@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/white_concrete_powder"
+      },
+      {
+        "model": "zuckerwars:block/sim/white_concrete_powder",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/white_concrete_powder",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/white_concrete_powder",
+        "y": 270
+      }
+    ]
+  }
+}

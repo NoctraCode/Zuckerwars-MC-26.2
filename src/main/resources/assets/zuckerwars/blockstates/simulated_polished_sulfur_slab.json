@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/polished_sulfur_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/polished_sulfur"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/polished_sulfur_slab_top"
+    }
+  }
+}

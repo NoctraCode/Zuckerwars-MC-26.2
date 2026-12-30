@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_campfire", "textures": {"fire": "zuckerwars:block/sim/campfire_fire", "lit_log": "zuckerwars:block/sim/campfire_log_lit"}}

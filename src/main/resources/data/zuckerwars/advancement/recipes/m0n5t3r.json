@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "zuckerwars:m0n5t3r"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_minecraft_diamond_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_minecraft_glass_bottle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glass_bottle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minecraft_diamond_block",
+      "has_minecraft_glass_bottle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "zuckerwars:m0n5t3r"
+    ]
+  }
+}

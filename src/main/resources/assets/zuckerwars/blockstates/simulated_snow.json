@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "layers=1": {
+      "model": "zuckerwars:block/sim/snow_height2"
+    },
+    "layers=2": {
+      "model": "zuckerwars:block/sim/snow_height4"
+    },
+    "layers=3": {
+      "model": "zuckerwars:block/sim/snow_height6"
+    },
+    "layers=4": {
+      "model": "zuckerwars:block/sim/snow_height8"
+    },
+    "layers=5": {
+      "model": "zuckerwars:block/sim/snow_height10"
+    },
+    "layers=6": {
+      "model": "zuckerwars:block/sim/snow_height12"
+    },
+    "layers=7": {
+      "model": "zuckerwars:block/sim/snow_height14"
+    },
+    "layers=8": {
+      "model": "zuckerwars:block/sim/snow_block"
+    }
+  }
+}

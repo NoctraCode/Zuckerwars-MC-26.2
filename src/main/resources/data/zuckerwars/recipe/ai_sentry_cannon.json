@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "BNB",
+    "BBB"
+  ],
+  "key": {
+    "B": "zuckerwars:zuckerborg_turret_barrel",
+    "N": "minecraft:netherite_block"
+  },
+  "result": {
+    "id": "zuckerwars:ai_sentry_cannon",
+    "count": 1
+  }
+}

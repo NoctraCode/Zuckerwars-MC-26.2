@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "zuckerwars:block/sim/podzol"
+      },
+      {
+        "model": "zuckerwars:block/sim/podzol",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/podzol",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/podzol",
+        "y": 270
+      }
+    ],
+    "snowy=true": {
+      "model": "zuckerwars:block/sim/grass_block_snow"
+    }
+  }
+}

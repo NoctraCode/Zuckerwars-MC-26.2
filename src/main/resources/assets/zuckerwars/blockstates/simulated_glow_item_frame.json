@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "map=false": { "model": "zuckerwars:block/sim/glow_item_frame" },
+        "map=true":  { "model": "zuckerwars:block/sim/glow_item_frame_map" }
+    }
+}

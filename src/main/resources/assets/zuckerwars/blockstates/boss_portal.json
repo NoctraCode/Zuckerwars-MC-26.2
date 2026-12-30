@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "zuckerwars:block/boss_portal" }
+  }
+}

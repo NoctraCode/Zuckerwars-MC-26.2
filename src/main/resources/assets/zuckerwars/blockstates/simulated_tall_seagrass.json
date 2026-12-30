@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "zuckerwars:block/sim/tall_seagrass_bottom"
+    },
+    "half=upper": {
+      "model": "zuckerwars:block/sim/tall_seagrass_top"
+    }
+  }
+}

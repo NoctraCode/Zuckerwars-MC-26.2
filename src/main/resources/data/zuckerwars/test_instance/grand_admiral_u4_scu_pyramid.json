@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u4_scu_pyramid",
+  "environment": "zuckerwars:update4_scu_pyramid",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

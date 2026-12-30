@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/polished_deepslate_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/polished_deepslate"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/polished_deepslate_slab_top"
+    }
+  }
+}

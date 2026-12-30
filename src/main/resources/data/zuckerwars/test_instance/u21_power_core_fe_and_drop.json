@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u21_power_core_fe_and_drop",
+  "environment": "zuckerwars:update21",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

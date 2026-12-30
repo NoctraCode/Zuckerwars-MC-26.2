@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/prismarine_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/prismarine"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/prismarine_slab_top"
+    }
+  }
+}

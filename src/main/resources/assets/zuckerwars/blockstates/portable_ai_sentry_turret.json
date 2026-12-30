@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "zuckerwars:block/portable_ai_sentry_turret"
+    },
+    "powered=true": {
+      "model": "zuckerwars:block/portable_ai_sentry_turret"
+    }
+  }
+}

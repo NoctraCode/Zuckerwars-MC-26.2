@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/cube_directional", "textures": {"down": "zuckerwars:block/sim/jigsaw_side", "east": "zuckerwars:block/sim/jigsaw_side", "north": "zuckerwars:block/sim/jigsaw_top", "particle": "zuckerwars:block/sim/jigsaw_top", "south": "zuckerwars:block/sim/jigsaw_bottom", "up": "zuckerwars:block/sim/jigsaw_lock", "west": "zuckerwars:block/sim/jigsaw_side"}}

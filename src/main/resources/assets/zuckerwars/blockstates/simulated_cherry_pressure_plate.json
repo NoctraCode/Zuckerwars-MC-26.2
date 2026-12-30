@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "zuckerwars:block/sim/cherry_pressure_plate"
+    },
+    "powered=true": {
+      "model": "zuckerwars:block/sim/cherry_pressure_plate_down"
+    }
+  }
+}

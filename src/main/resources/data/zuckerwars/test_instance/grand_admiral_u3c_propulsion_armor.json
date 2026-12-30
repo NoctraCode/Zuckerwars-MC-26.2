@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u3c_propulsion_armor",
+  "environment": "zuckerwars:update3c_isolated",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "zuckerwars:block/sim/mycelium"
+      },
+      {
+        "model": "zuckerwars:block/sim/mycelium",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/mycelium",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/mycelium",
+        "y": 270
+      }
+    ],
+    "snowy=true": {
+      "model": "zuckerwars:block/sim/grass_block_snow"
+    }
+  }
+}

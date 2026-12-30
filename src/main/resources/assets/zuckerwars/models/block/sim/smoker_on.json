@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/orientable_with_bottom", "textures": {"bottom": "zuckerwars:block/sim/smoker_bottom", "front": "zuckerwars:block/sim/smoker_front_on", "side": "zuckerwars:block/sim/smoker_side", "top": "zuckerwars:block/sim/smoker_top"}}

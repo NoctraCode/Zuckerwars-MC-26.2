@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/netherrack"
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 270
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 270,
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 270,
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "y": 270
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "zuckerwars:block/sim/netherrack",
+        "x": 270,
+        "y": 270
+      }
+    ]
+  }
+}

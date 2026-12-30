@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u5_emp_ignores_others",
+  "environment": "zuckerwars:update5_isolated",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

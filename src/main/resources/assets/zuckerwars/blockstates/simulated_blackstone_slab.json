@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/blackstone_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/blackstone"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/blackstone_slab_top"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u18_airship_autopilot",
+  "environment": "zuckerwars:update18",
+  "structure": "minecraft:empty",
+  "max_ticks": 600
+}

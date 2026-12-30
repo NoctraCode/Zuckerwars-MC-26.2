@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "zuckerwars:block/sim/quartz_block"
+    }
+  }
+}

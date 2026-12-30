@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/sculk"
+      },
+      {
+        "model": "zuckerwars:block/sim/sculk_mirrored"
+      },
+      {
+        "model": "zuckerwars:block/sim/sculk",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/sculk_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

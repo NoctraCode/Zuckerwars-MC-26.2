@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "zuckerwars:item/sim/goat_horn"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "zuckerwars:item/sim/tooting_goat_horn"
+    },
+    "property": "minecraft:using_item"
+  }
+}

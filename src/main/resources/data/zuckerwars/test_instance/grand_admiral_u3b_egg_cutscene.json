@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u3b_egg_cutscene",
+  "environment": "zuckerwars:update3b_egg_cutscene",
+  "structure": "minecraft:empty",
+  "max_ticks": 600
+}

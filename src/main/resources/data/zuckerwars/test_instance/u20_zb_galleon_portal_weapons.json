@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u20_zb_galleon_portal_weapons",
+  "environment": "zuckerwars:update20",
+  "structure": "minecraft:empty",
+  "max_ticks": 600
+}

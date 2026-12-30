@@ -1,0 +1,8 @@
+{
+  "comparator_output": 14,
+  "description": {
+    "translate": "jukebox_song.zuckerwars.the_captain"
+  },
+  "length_in_seconds": 273.74,
+  "sound_event": "zuckerwars:music_disc.the_captain"
+}

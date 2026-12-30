@@ -1,0 +1,504 @@
+{
+  "music.zuckerborg_grand_admiral": {
+    "sounds": [
+      {
+        "name": "zuckerwars:music/zuckerborg_grand_admiral_theme",
+        "stream": true
+      }
+    ]
+  },
+  "zuckerborg.attack_tell_charge": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.attack_tell_charge",
+    "sounds": [
+      {
+        "name": "block.respawn_anchor.charge",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.block_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.block_impact",
+    "sounds": [
+      {
+        "name": "item.shield.block",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.body_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.body_impact",
+    "sounds": [
+      {
+        "name": "entity.generic.big_fall",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boot_scuff": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boot_scuff",
+    "sounds": [
+      {
+        "name": "block.gravel.step",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boot_step": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boot_step",
+    "sounds": [
+      {
+        "name": "entity.iron_golem.step",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boot_step_heavy": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boot_step_heavy",
+    "sounds": [
+      {
+        "name": "entity.ravager.step",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boss_death_scream": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boss_death_scream",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.defeated",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boss_hurt": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boss_hurt",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.hurt",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boss_hurt_heavy": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boss_hurt_heavy",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.hurt",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.boss_roar": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.boss_roar",
+    "sounds": [
+      {
+        "name": "entity.ravager.roar",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.combo_tell_roar": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.combo_tell_roar",
+    "sounds": [
+      {
+        "name": "entity.warden.agitated",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.dash_boom": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.dash_boom",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.flying_attack",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.dash_charge": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.dash_charge",
+    "sounds": [
+      {
+        "name": "entity.breeze.charge",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.dive_whoosh": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.dive_whoosh",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.flying_attack",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.dodge_whoosh": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.dodge_whoosh",
+    "sounds": [
+      {
+        "name": "entity.breeze.slide",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.electric_convulse": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.electric_convulse",
+    "sounds": [
+      {
+        "name": "entity.lightning_bolt.impact",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.electric_sputter": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.electric_sputter",
+    "sounds": [
+      {
+        "name": "block.redstone_torch.burnout",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.eyes_boot_up": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.eyes_boot_up",
+    "sounds": [
+      {
+        "name": "block.beacon.activate",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.falling_wind": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.falling_wind",
+    "sounds": [
+      {
+        "name": "item.elytra.flying",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.flight_boost": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.flight_boost",
+    "sounds": [
+      {
+        "name": "entity.firework_rocket.launch",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.flight_brake": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.flight_brake",
+    "sounds": [
+      {
+        "name": "entity.breeze.land",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.heavy_kick_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.heavy_kick_impact",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.roundhouse_kick",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.heavy_punch_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.heavy_punch_impact",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.melee",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.kick_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.kick_impact",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.roundhouse_kick",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.knee_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.knee_impact",
+    "sounds": [
+      {
+        "name": "block.anvil.land",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.knuckle_crack": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.knuckle_crack",
+    "sounds": [
+      {
+        "name": "block.chain.break",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.laser_charge": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.laser_charge",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.charge_up",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.laser_fire": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.laser_fire",
+    "sounds": [
+      {
+        "name": "entity.guardian.attack",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.laser_fire_sustained": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.laser_fire_sustained",
+    "sounds": [
+      {
+        "name": "entity.guardian.attack",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.laser_power_down": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.laser_power_down",
+    "sounds": [
+      {
+        "name": "block.beacon.deactivate",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.launch_boom": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.launch_boom",
+    "sounds": [
+      {
+        "name": "entity.generic.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.low_hum": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.low_hum",
+    "sounds": [
+      {
+        "name": "block.conduit.ambient",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.neck_crack": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.neck_crack",
+    "sounds": [
+      {
+        "name": "block.bone_block.break",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.power_up": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.power_up",
+    "sounds": [
+      {
+        "name": "block.respawn_anchor.charge",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.punch_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.punch_impact",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.melee",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.slam_impact": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.slam_impact",
+    "sounds": [
+      {
+        "name": "item.mace.smash_ground_heavy",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.slam_windup": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.slam_windup",
+    "sounds": [
+      {
+        "name": "zuckerwars:entity.zuckerborg_grand_admiral.charge_up",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.taunt_come_here": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.taunt_come_here",
+    "sounds": [
+      {
+        "name": "entity.piglin_brute.angry",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.whoosh": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.whoosh",
+    "sounds": [
+      {
+        "name": "entity.player.attack.sweep",
+        "type": "event"
+      }
+    ]
+  },
+  "zuckerborg.whoosh_heavy": {
+    "subtitle": "subtitles.zuckerwars.zuckerborg.whoosh_heavy",
+    "sounds": [
+      {
+        "name": "entity.player.attack.sweep",
+        "type": "event"
+      }
+    ]
+  },
+  "entity.zuckerborg_grand_admiral.hurt": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/hurt_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/hurt_2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/hurt_3",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.hurt"
+  },
+  "entity.zuckerborg_grand_admiral.melee": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/melee_attack_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/melee_attack_2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/melee_attack_4",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.melee"
+  },
+  "entity.zuckerborg_grand_admiral.uppercut_hook": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/melee_attack_uppercut_and_hook",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.uppercut_hook"
+  },
+  "entity.zuckerborg_grand_admiral.roundhouse_kick": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/roundhouse_kick",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.roundhouse_kick"
+  },
+  "entity.zuckerborg_grand_admiral.flying_attack": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/flying_attack",
+        "attenuation_distance": 32
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.flying_attack"
+  },
+  "entity.zuckerborg_grand_admiral.charge_up": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/attack_charge_up",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.charge_up"
+  },
+  "entity.zuckerborg_grand_admiral.defeated": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/defeated",
+        "attenuation_distance": 48
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.defeated"
+  },
+  "entity.zuckerborg_grand_admiral.power_on": {
+    "sounds": [
+      {
+        "name": "zuckerwars:entity/zuckerborg_grand_admiral/power_on_hit_by_player",
+        "attenuation_distance": 48
+      }
+    ],
+    "subtitle": "subtitles.zuckerwars.entity.zuckerborg_grand_admiral.power_on"
+  },
+  "music.the_captain": {
+    "sounds": [
+      {
+        "name": "zuckerwars:music/the_captain",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.the_captain": {
+    "sounds": [
+      {
+        "name": "zuckerwars:music/the_captain",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.mr_blue": {
+    "sounds": [
+      {
+        "name": "zuckerwars:music/zuckerborg_grand_admiral_theme",
+        "stream": true
+      }
+    ]
+  },
+  "entity.high_voltage_turret.crackle": {
+    "subtitle": "subtitles.zuckerwars.hv_turret.crackle",
+    "sounds": [
+      "zuckerwars:entity/high_voltage_turret/crackle1",
+      "zuckerwars:entity/high_voltage_turret/crackle2"
+    ]
+  },
+  "entity.high_voltage_turret.hum": {
+    "subtitle": "subtitles.zuckerwars.hv_turret.hum",
+    "sounds": [
+      "zuckerwars:entity/high_voltage_turret/hum"
+    ]
+  },
+  "item.rotary_arrow_minigun.shoot": {
+    "subtitle": "subtitles.zuckerwars.rotary_arrow_minigun.shoot",
+    "sounds": [
+      {
+        "name": "zuckerwars:item/rotary_arrow_minigun_shoot",
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:phase3_transition",
+  "environment": "minecraft:default",
+  "structure": "minecraft:empty",
+  "max_ticks": 260
+}

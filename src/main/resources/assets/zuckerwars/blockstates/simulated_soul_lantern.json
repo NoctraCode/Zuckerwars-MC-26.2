@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "zuckerwars:block/sim/soul_lantern"
+    },
+    "hanging=true": {
+      "model": "zuckerwars:block/sim/soul_lantern_hanging"
+    }
+  }
+}

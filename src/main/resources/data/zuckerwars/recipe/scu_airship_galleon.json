@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " W ",
+    "NZN",
+    "NNN"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "N": "minecraft:netherite_block",
+    "Z": "zuckerwars:zuckercube"
+  },
+  "result": {
+    "id": "zuckerwars:scu_airship_galleon",
+    "count": 1
+  }
+}

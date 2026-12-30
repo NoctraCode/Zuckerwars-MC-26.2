@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/lily_pad"
+      },
+      {
+        "model": "zuckerwars:block/sim/lily_pad",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/lily_pad",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/lily_pad",
+        "y": 270
+      }
+    ]
+  }
+}

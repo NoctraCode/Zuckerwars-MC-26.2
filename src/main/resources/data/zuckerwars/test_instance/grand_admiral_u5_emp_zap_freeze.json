@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u5_emp_zap_freeze",
+  "environment": "zuckerwars:update5",
+  "structure": "minecraft:empty",
+  "max_ticks": 80
+}

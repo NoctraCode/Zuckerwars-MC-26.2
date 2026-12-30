@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u5_portal_open",
+  "environment": "zuckerwars:update5_portal",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

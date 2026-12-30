@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u6_dish_summon",
+  "environment": "zuckerwars:update6_dish",
+  "structure": "minecraft:empty",
+  "max_ticks": 1000
+}

@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "extended=false,facing=down": {
+      "model": "zuckerwars:block/sim/piston",
+      "x": 90
+    },
+    "extended=false,facing=east": {
+      "model": "zuckerwars:block/sim/piston",
+      "y": 90
+    },
+    "extended=false,facing=north": {
+      "model": "zuckerwars:block/sim/piston"
+    },
+    "extended=false,facing=south": {
+      "model": "zuckerwars:block/sim/piston",
+      "y": 180
+    },
+    "extended=false,facing=up": {
+      "model": "zuckerwars:block/sim/piston",
+      "x": 270
+    },
+    "extended=false,facing=west": {
+      "model": "zuckerwars:block/sim/piston",
+      "y": 270
+    },
+    "extended=true,facing=down": {
+      "model": "zuckerwars:block/sim/piston_base",
+      "x": 90
+    },
+    "extended=true,facing=east": {
+      "model": "zuckerwars:block/sim/piston_base",
+      "y": 90
+    },
+    "extended=true,facing=north": {
+      "model": "zuckerwars:block/sim/piston_base"
+    },
+    "extended=true,facing=south": {
+      "model": "zuckerwars:block/sim/piston_base",
+      "y": 180
+    },
+    "extended=true,facing=up": {
+      "model": "zuckerwars:block/sim/piston_base",
+      "x": 270
+    },
+    "extended=true,facing=west": {
+      "model": "zuckerwars:block/sim/piston_base",
+      "y": 270
+    }
+  }
+}

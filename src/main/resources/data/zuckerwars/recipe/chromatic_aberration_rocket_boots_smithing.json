@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "zuckerwars:chromatic_upgrade_smithing_template",
+  "base": "minecraft:netherite_boots",
+  "addition": "minecraft:nether_star",
+  "result": {
+    "id": "zuckerwars:chromatic_aberration_rocket_boots",
+    "count": 1
+  }
+}

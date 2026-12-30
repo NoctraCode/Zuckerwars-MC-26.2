@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "zuckerwars:block/sim/attached_pumpkin_stem",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/attached_pumpkin_stem",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/attached_pumpkin_stem",
+      "y": 270
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/attached_pumpkin_stem"
+    }
+  }
+}

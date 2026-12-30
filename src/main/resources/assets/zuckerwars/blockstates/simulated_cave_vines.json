@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "zuckerwars:block/sim/cave_vines"
+    },
+    "berries=true": {
+      "model": "zuckerwars:block/sim/cave_vines_lit"
+    }
+  }
+}

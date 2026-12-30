@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_sculk_shrieker", "textures": {"bottom": "zuckerwars:block/sim/sculk_shrieker_bottom", "inner_top": "zuckerwars:block/sim/sculk_shrieker_inner_top", "particle": "zuckerwars:block/sim/sculk_shrieker_bottom", "side": "zuckerwars:block/sim/sculk_shrieker_side", "top": "zuckerwars:block/sim/sculk_shrieker_top"}}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u3b_egg_roof",
+  "environment": "zuckerwars:update3b_egg_roof",
+  "structure": "minecraft:empty",
+  "max_ticks": 300
+}

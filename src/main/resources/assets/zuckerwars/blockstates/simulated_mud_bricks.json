@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "zuckerwars:block/sim/mud_bricks_north_west_mirrored"
+    }
+  }
+}

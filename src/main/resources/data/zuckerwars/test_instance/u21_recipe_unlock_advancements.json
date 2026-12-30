@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u21_recipe_unlock_advancements",
+  "environment": "zuckerwars:update21",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

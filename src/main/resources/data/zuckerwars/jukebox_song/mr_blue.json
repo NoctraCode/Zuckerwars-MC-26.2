@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "jukebox_song.zuckerwars.mr_blue"
+  },
+  "length_in_seconds": 234.66,
+  "sound_event": "zuckerwars:music_disc.mr_blue"
+}

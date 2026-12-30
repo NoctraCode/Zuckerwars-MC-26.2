@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u6_emp_beacon_live",
+  "environment": "zuckerwars:update5_isolated",
+  "structure": "minecraft:empty",
+  "max_ticks": 300
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "zuckerwars:block/sim/cherry_log_x"
+    },
+    "axis=y": {
+      "model": "zuckerwars:block/sim/cherry_log_y"
+    },
+    "axis=z": {
+      "model": "zuckerwars:block/sim/cherry_log_z"
+    }
+  }
+}

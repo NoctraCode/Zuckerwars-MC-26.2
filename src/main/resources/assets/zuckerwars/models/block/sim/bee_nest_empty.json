@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/orientable_with_bottom", "textures": {"bottom": "zuckerwars:block/sim/bee_nest_bottom", "front": "zuckerwars:block/sim/bee_nest_front", "particle": "zuckerwars:block/sim/bee_nest_side", "side": "zuckerwars:block/sim/bee_nest_side", "top": "zuckerwars:block/sim/bee_nest_top"}}

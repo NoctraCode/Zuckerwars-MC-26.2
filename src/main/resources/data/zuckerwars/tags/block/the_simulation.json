@@ -1,0 +1,4797 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "zuckerwars:simulated_acacia_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_acacia_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_activator_rail",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_air",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_allium",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_amethyst_cluster",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_ancient_debris",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_andesite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_anvil",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_attached_melon_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_attached_pumpkin_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_azalea",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_azalea_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_azure_bluet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_mosaic",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bamboo_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_barrel",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_barrier",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_basalt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_beacon",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bedrock",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bee_nest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_beehive",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_beetroots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bell",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_big_dripleaf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_big_dripleaf_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_birch_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_black_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blackstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blackstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blackstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_ice",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_orchid",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_blue_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bone_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bookshelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brain_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brain_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brain_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brain_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brewing_stand",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_mushroom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_mushroom_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_brown_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bubble_column",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bubble_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bubble_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bubble_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bubble_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_budding_amethyst",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cactus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cactus_flower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_calcite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_calibrated_sculk_sensor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_campfire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_carrots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cartography_table",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_carved_pumpkin",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cauldron",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cave_air",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cave_vines",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cave_vines_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chain_command_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cherry_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chipped_anvil",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_bookshelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_cinnabar",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_polished_blackstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_quartz_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_red_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_resin_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_sulfur",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_tuff",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chiseled_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chorus_flower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_chorus_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cinnabar_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_clay",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_closed_eyeblossom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_coal_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_coal_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_coarse_dirt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobbled_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobbled_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobbled_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobblestone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobblestone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobblestone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobblestone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cobweb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cocoa",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_command_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_comparator",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_composter",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_conduit",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_copper_wall_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cornflower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cracked_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cracked_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cracked_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cracked_polished_blackstone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cracked_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crafter",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crafting_table",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_creaking_heart",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_creeper_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_creeper_wall_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_fungus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_hyphae",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_nylium",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crimson_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_crying_obsidian",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_red_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_red_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cut_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_cyan_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_damaged_anvil",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dandelion",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_prismarine",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_prismarine_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dark_prismarine_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_daylight_detector",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_brain_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_brain_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_brain_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_brain_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_bubble_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_bubble_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_bubble_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_bubble_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_fire_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_fire_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_fire_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_fire_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_horn_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_horn_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_horn_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_horn_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_tube_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_tube_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_tube_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dead_tube_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_decorated_pot",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_coal_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_copper_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_gold_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_iron_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_tile_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_tile_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_detector_rail",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diamond_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diorite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dirt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dirt_path",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dispenser",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dragon_egg",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dragon_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dragon_wall_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dried_ghast",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dried_kelp_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dripstone_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_dropper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_emerald_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_enchanting_table",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_gateway",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_portal",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_portal_frame",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_stone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_stone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_stone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_stone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_end_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_ender_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_exposed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_farmland",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fire_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fire_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fire_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fire_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_firefly_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_fletching_table",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_flower_pot",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_flowering_azalea",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_flowering_azalea_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_frogspawn",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_frosted_ice",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_furnace",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gilded_blackstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_glow_item_frame",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_glow_lichen",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_glowstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gold_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gold_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_golden_dandelion",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_granite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_granite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_granite_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_grass_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gravel",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_gray_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_green_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_grindstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_hanging_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_hay_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_heavy_core",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_heavy_weighted_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_honey_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_honeycomb_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_hopper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_horn_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_horn_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_horn_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_horn_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_ice",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_chiseled_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_cobblestone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_cracked_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_mossy_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_stone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_infested_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_iron_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_item_frame",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jack_o_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jigsaw",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jukebox",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_jungle_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_kelp",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_kelp_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_ladder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lapis_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_large_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_large_fern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lava",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lava_cauldron",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_leaf_litter",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lectern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lever",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_blue_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_gray_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_light_weighted_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lilac",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lily_of_the_valley",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lily_pad",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lime_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_lodestone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_loom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magenta_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_magma_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_propagule",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mangrove_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_medium_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_melon",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_melon_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_moss_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_moss_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_cobblestone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_cobblestone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_cobblestone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_cobblestone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_stone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_stone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_stone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mossy_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_moving_piston",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mud",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mud_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mud_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mud_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mud_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_muddy_mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mushroom_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_mycelium",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_brick_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_portal",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_sprouts",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_wart",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_nether_wart_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_netherite_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_netherrack",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_note_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_observer",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_obsidian",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_ochre_froglight",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_open_eyeblossom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_orange_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxeye_daisy",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_oxidized_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_packed_ice",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_packed_mud",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_hanging_moss",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_moss_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_moss_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pale_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pearlescent_froglight",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_peony",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_petrified_oak_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_piglin_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_piglin_wall_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_petals",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pink_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_piston",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_piston_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pitcher_crop",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pitcher_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_player_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_player_wall_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_podzol",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_andesite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_basalt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_cinnabar",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_cinnabar_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_cinnabar_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_cinnabar_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_diorite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_granite",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_granite_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_sulfur",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_sulfur_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_sulfur_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_sulfur_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_tuff",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_polished_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_poppy",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potatoes",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potent_sulfur",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_acacia_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_allium",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_azalea_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_azure_bluet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_bamboo",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_birch_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_blue_orchid",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_brown_mushroom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_cactus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_cherry_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_closed_eyeblossom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_cornflower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_crimson_fungus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_crimson_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_dandelion",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_dark_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_dead_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_fern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_flowering_azalea_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_golden_dandelion",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_jungle_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_lily_of_the_valley",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_mangrove_propagule",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_open_eyeblossom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_orange_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_oxeye_daisy",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_pale_oak_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_pink_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_poppy",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_red_mushroom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_red_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_spruce_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_torchflower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_warped_fungus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_warped_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_white_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_potted_wither_rose",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_powder_snow",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_powder_snow_cauldron",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_powered_rail",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pumpkin",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_pumpkin_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purple_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purpur_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purpur_pillar",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purpur_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_purpur_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_quartz_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_quartz_pillar",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_rail",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_raw_copper_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_raw_gold_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_raw_iron_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_mushroom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_mushroom_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_nether_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_nether_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_sand",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_red_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_lamp",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_redstone_wire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_reinforced_deepslate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_repeater",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_repeating_command_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_resin_clump",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_respawn_anchor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_rooted_dirt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_rose_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sand",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_scaffolding",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sculk",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sculk_catalyst",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sculk_sensor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sculk_shrieker",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sculk_vein",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sea_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sea_pickle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_seagrass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_short_dry_grass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_short_grass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_shroomlight",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_skeleton_skull",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_skeleton_wall_skull",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_slime_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_small_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_small_dripleaf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smithing_table",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smoker",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_basalt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_quartz",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_red_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_red_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_red_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_sandstone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_stone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_smooth_stone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sniffer_egg",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_snow",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_snow_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_campfire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_fire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_sand",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_soil",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_soul_wall_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spawner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sponge",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spore_blossom",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_leaves",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_sapling",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_spruce_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sticky_piston",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stonecutter",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_acacia_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_acacia_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_bamboo_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_birch_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_birch_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_cherry_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_cherry_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_crimson_hyphae",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_crimson_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_dark_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_dark_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_jungle_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_jungle_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_mangrove_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_mangrove_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_pale_oak_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_pale_oak_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_spruce_log",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_spruce_wood",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_warped_hyphae",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_stripped_warped_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_structure_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_structure_void",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sugar_cane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_spike",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sulfur_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sunflower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_suspicious_gravel",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_suspicious_sand",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_sweet_berry_bush",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tall_dry_grass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tall_grass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tall_seagrass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_target",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_test_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_test_instance_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tinted_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tnt",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_torchflower",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_torchflower_crop",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_trial_spawner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tripwire",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tripwire_hook",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tube_coral",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tube_coral_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tube_coral_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tube_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_brick_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_brick_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_turtle_egg",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_twisting_vines",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_twisting_vines_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_vault",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_verdant_froglight",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_vine",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_void_air",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wall_torch",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_button",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_fence",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_fence_gate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_fungus",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_hyphae",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_nylium",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_planks",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_roots",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_shelf",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_stem",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_wall_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_wall_sign",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_warped_wart_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_water",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_water_cauldron",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_block",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_exposed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_oxidized_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_waxed_weathered_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_chiseled_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_bars",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_bulb",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_chain",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_chest",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_door",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_golem_statue",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_grate",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weathered_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weeping_vines",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_weeping_vines_plant",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wet_sponge",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wheat",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_tulip",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_white_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wildflowers",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wither_rose",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wither_skeleton_skull",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_wither_skeleton_wall_skull",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_bed",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_candle",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_candle_cake",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_carpet",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_concrete",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_concrete_powder",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_shulker_box",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_stained_glass",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_terracotta",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_wall_banner",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_yellow_wool",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_zombie_head",
+      "required": false
+    },
+    {
+      "id": "zuckerwars:simulated_zombie_wall_head",
+      "required": false
+    }
+  ]
+}

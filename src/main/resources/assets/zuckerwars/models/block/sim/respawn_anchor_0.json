@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/cube_bottom_top", "textures": {"bottom": "zuckerwars:block/sim/respawn_anchor_bottom", "side": "zuckerwars:block/sim/respawn_anchor_side0", "top": "zuckerwars:block/sim/respawn_anchor_top_off"}}

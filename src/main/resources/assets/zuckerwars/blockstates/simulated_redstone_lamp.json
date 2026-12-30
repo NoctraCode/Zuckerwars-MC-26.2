@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "zuckerwars:block/sim/redstone_lamp"
+    },
+    "lit=true": {
+      "model": "zuckerwars:block/sim/redstone_lamp_on"
+    }
+  }
+}

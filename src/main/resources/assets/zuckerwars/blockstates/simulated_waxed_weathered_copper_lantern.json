@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "zuckerwars:block/sim/weathered_copper_lantern"
+    },
+    "hanging=true": {
+      "model": "zuckerwars:block/sim/weathered_copper_lantern_hanging"
+    }
+  }
+}

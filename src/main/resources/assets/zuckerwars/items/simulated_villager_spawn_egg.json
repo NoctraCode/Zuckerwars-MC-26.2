@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "zuckerwars:item/sim/villager_spawn_egg"
+  }
+}

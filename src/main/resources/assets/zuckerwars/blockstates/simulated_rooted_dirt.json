@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/rooted_dirt"
+      },
+      {
+        "model": "zuckerwars:block/sim/rooted_dirt",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/rooted_dirt",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/rooted_dirt",
+        "y": 270
+      }
+    ]
+  }
+}

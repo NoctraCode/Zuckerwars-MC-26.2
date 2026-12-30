@@ -1,0 +1,11 @@
+{
+  "type": "zuckerwars:scu",
+  "generator": {
+    "type": "zuckerwars:scu_islands",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "zuckerwars:scu_sky"
+    },
+    "settings": "zuckerwars:scu"
+  }
+}

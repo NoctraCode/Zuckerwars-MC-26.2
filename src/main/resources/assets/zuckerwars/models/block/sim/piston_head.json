@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_piston_head", "textures": {"platform": "zuckerwars:block/sim/piston_top", "side": "zuckerwars:block/sim/piston_side", "unsticky": "zuckerwars:block/sim/piston_top"}}

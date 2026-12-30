@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "zuckerwars:block/sim/red_candle_cake"
+    },
+    "lit=true": {
+      "model": "zuckerwars:block/sim/red_candle_cake_lit"
+    }
+  }
+}

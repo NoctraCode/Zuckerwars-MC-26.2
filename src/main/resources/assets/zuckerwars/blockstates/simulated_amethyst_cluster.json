@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "zuckerwars:block/sim/amethyst_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "zuckerwars:block/sim/amethyst_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "zuckerwars:block/sim/amethyst_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "zuckerwars:block/sim/amethyst_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "zuckerwars:block/sim/amethyst_cluster"
+    },
+    "facing=west": {
+      "model": "zuckerwars:block/sim/amethyst_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

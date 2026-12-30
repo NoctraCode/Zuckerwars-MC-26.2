@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "zuckerwars:update8",
+  "function": "zuckerwars:u8fix_portal_and_beam",
+  "max_ticks": 100,
+  "structure": "minecraft:empty"
+}

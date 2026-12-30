@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/tuff_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/tuff"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/tuff_slab_top"
+    }
+  }
+}

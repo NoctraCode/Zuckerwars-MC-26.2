@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "zuckerwars:item/simulated_z_cube"
+  }
+}

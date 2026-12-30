@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/sand"
+      },
+      {
+        "model": "zuckerwars:block/sim/sand",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/sand",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/sand",
+        "y": 270
+      }
+    ]
+  }
+}

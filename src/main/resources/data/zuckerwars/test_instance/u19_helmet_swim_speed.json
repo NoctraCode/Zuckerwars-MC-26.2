@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u19_helmet_swim_speed",
+  "environment": "zuckerwars:update19",
+  "structure": "minecraft:empty",
+  "max_ticks": 600
+}

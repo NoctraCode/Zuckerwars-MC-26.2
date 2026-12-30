@@ -1,0 +1,85 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#78a7ff"
+  },
+  "carvers": [
+    "zuckerwars:scu_cave"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_andesite_upper",
+      "zuckerwars:scu_ore_coal",
+      "zuckerwars:scu_ore_iron",
+      "zuckerwars:scu_ore_copper",
+      "zuckerwars:scu_ore_gold",
+      "zuckerwars:scu_ore_redstone",
+      "zuckerwars:scu_ore_lapis",
+      "zuckerwars:scu_ore_diamond",
+      "zuckerwars:scu_ore_emerald"
+    ],
+    [],
+    [],
+    [
+      "zuckerwars:scu_trees",
+      "minecraft:flower_plains",
+      "minecraft:flower_default",
+      "minecraft:patch_grass_plain",
+      "minecraft:patch_tall_grass_2"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "minecraft:sheep",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 12
+      },
+      {
+        "type": "minecraft:pig",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:chicken",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:cow",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 8
+      }
+    ],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.8
+}

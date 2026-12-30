@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u21_zuckerborg_death_messages",
+  "environment": "zuckerwars:update21",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

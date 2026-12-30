@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u4_scu_suppression_rules",
+  "environment": "zuckerwars:update4",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

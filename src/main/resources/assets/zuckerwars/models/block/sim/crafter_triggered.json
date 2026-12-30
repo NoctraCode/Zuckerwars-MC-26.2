@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/crafter", "textures": {"top": "zuckerwars:block/sim/crafter_top_triggered", "south": "zuckerwars:block/sim/crafter_south_triggered", "west": "zuckerwars:block/sim/crafter_west_triggered", "east": "zuckerwars:block/sim/crafter_east_triggered"}}

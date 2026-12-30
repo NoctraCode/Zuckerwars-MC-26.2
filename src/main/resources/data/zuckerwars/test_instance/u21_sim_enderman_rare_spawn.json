@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u21_sim_enderman_rare_spawn",
+  "environment": "zuckerwars:update21",
+  "structure": "minecraft:empty",
+  "max_ticks": 400
+}

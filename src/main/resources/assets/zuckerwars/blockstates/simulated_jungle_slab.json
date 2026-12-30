@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "zuckerwars:block/sim/jungle_slab"
+    },
+    "type=double": {
+      "model": "zuckerwars:block/sim/jungle_planks"
+    },
+    "type=top": {
+      "model": "zuckerwars:block/sim/jungle_slab_top"
+    }
+  }
+}

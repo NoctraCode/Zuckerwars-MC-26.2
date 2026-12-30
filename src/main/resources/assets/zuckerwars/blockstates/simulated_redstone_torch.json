@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "zuckerwars:block/sim/redstone_torch_off"
+    },
+    "lit=true": {
+      "model": "zuckerwars:block/sim/redstone_torch"
+    }
+  }
+}

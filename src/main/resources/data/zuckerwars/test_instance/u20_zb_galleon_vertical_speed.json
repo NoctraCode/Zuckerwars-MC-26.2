@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u20_zb_galleon_vertical_speed",
+  "environment": "zuckerwars:update20",
+  "structure": "minecraft:empty",
+  "max_ticks": 600
+}

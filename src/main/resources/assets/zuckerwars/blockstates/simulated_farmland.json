@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "moisture=0": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=1": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=2": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=3": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=4": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=5": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=6": {
+      "model": "zuckerwars:block/sim/farmland"
+    },
+    "moisture=7": {
+      "model": "zuckerwars:block/sim/farmland_moist"
+    }
+  }
+}

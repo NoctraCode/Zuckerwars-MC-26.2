@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:item/sim/generated", "textures": {"layer0": "zuckerwars:item/sim/pointed_dripstone"}, "display": {"thirdperson_righthand": {"rotation": [0, 100, 0], "translation": [-1, -1, 0], "scale": [0.9, 0.9, 0.9]}, "firstperson_righthand": {"rotation": [0, 100, 0], "translation": [0, -2, 0], "scale": [0.9, 0.9, 0.9]}}}

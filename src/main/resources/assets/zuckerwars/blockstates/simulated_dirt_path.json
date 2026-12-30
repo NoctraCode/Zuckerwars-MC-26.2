@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "zuckerwars:block/sim/dirt_path"
+      },
+      {
+        "model": "zuckerwars:block/sim/dirt_path",
+        "y": 90
+      },
+      {
+        "model": "zuckerwars:block/sim/dirt_path",
+        "y": 180
+      },
+      {
+        "model": "zuckerwars:block/sim/dirt_path",
+        "y": 270
+      }
+    ]
+  }
+}

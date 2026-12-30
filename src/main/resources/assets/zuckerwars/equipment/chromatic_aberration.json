@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "zuckerwars:chromatic_aberration"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "zuckerwars:chromatic_aberration"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_vault", "textures": {"bottom": "zuckerwars:block/sim/vault_bottom", "front": "zuckerwars:block/sim/vault_front_ejecting", "side": "zuckerwars:block/sim/vault_side_on", "top": "zuckerwars:block/sim/vault_top_ejecting"}}

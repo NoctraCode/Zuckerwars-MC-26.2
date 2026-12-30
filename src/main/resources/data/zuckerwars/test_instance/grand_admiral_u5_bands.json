@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "zuckerwars:u5_bands",
+  "environment": "zuckerwars:update5",
+  "structure": "minecraft:empty",
+  "max_ticks": 40
+}

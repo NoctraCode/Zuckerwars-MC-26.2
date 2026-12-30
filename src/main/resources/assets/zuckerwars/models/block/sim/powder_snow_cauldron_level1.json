@@ -1,0 +1,1 @@
+{"parent": "zuckerwars:block/sim/template_cauldron_level1", "textures": {"bottom": "zuckerwars:block/sim/cauldron_bottom", "content": "zuckerwars:block/sim/powder_snow", "inside": "zuckerwars:block/sim/cauldron_inner", "particle": "zuckerwars:block/sim/cauldron_side", "side": "zuckerwars:block/sim/cauldron_side", "top": "zuckerwars:block/sim/cauldron_top"}}

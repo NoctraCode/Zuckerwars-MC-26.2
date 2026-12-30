@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "B": "minecraft:beacon"
+  },
+  "pattern": [
+    "NBN",
+    "BBB",
+    "NBN"
+  ],
+  "result": {
+    "id": "zuckerwars:scu_beacon",
+    "count": 1
+  }
+}

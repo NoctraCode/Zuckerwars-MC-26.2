@@ -1,0 +1,1719 @@
+{
+  "_meta": {
+    "boss": "zuckerborg_grand_admiral",
+    "version": 2,
+    "date": "2026-12-11",
+    "units": "ticks (20/s), blocks, HP (2 HP = 1 heart)",
+    "source_animation_md5_zip": "023d2e093f3a72480e07301e0b82f276",
+    "hit_tick_rule": "midpoint of the move (see ANIMATION_SPEC.md §1); hit ticks are from the start of the payload clip; add trigger_offset_ticks for combined triggers and anim_transition_ticks",
+    "updated": "2026-12-11 final answers: 9 chunks always, portal route for dimension change without portal, logout next-attacker rule, retime applied by Mod Architect"
+  },
+  "health": {
+    "phase1_max": 500,
+    "phase2_max": 500,
+    "separate_pools": true,
+    "overflow_discarded": true,
+    "stagger_thresholds_p1": [
+      400,
+      300,
+      200,
+      100
+    ],
+    "phase3_max": 500
+  },
+  "attributes": {
+    "movement_speed": 0.3,
+    "walk_mult": 0.8,
+    "run_mult": 1.25,
+    "run_distance": 8,
+    "flying_speed": 0.6,
+    "follow_range": 160,
+    "knockback_resistance": 1,
+    "armor": 10,
+    "armor_toughness": 4,
+    "step_height": 1.5,
+    "hitbox": [
+      1.6,
+      5
+    ],
+    "follow_range_note": "vanilla attribute only; chase-anywhere does not use it"
+  },
+  "damage": {
+    "per_hit": 12,
+    "armor_mode": "bypass_armor",
+    "armor_mode_options": [
+      "vanilla",
+      "bypass_armor",
+      "exact"
+    ],
+    "difficulty_scaling": "never",
+    "per_target_lockout_ticks": 10,
+    "combo_max_hits_per_target": 3,
+    "post_finisher_grace_ticks": 30,
+    "shield_disable_ticks_finishers_and_slam": 100,
+    "armor_mode_note": "informational: the effect comes from data/minecraft/tags/damage_type/bypasses_armor.json (all three zuckerborg damage types). Do not add them to bypasses_enchantments, bypasses_effects, bypasses_resistance",
+    "damage_types": [
+      "zuckerwars:zuckerborg_strike",
+      "zuckerwars:zuckerborg_laser",
+      "zuckerwars:zuckerborg_shockwave"
+    ],
+    "tags": {
+      "bypasses_armor": true,
+      "bypasses_enchantments": false,
+      "bypasses_effects": false,
+      "bypasses_resistance": false,
+      "bypasses_invulnerability": false
+    },
+    "non_player_floor_hp": 0,
+    "formula": "12 * (1 - 0.2*resistance_level) * (1 - min(20, EPF)/25); armor points ignored, no armor durability loss",
+    "expected_damage": {
+      "no_armor": 12,
+      "any_armor_no_enchants": 12,
+      "prot1_full_set_EPF4": 10.08,
+      "prot2_full_set_EPF8": 8.16,
+      "prot3_full_set_EPF12": 6.24,
+      "prot4_full_set_EPF16": 4.32,
+      "prot4_set_resistance_I": 3.456,
+      "prot4_set_resistance_II": 2.592,
+      "prot4_set_resistance_III": 1.728,
+      "resistance_only_I_to_V": [
+        9.6,
+        7.2,
+        4.8,
+        2.4,
+        0
+      ],
+      "EPF20": 2.4
+    }
+  },
+  "perception": {
+    "sight_range_p1": 48,
+    "sight_range_p2": 64,
+    "los_recheck_ticks": 5,
+    "track_range": 96,
+    "projectile_scan_range": 6,
+    "projectile_scan_interval": 2,
+    "track_range_note": "same-dimension real-position tracking; farther (or dead/offline/other dimension) uses the breadcrumb trail (chase block)"
+  },
+  "targeting": {
+    "recent_damage_halflife_ticks": 300,
+    "w_recent": 1,
+    "w_total": 0.25,
+    "w_distance": -0.5,
+    "current_bonus": 25,
+    "target_lock_ticks": 100,
+    "respawn_grace_ticks": 100,
+    "return_home_regen_hp_per_s": 0,
+    "switch_margin": 150,
+    "online_alive_bonus": 1000,
+    "dead_bonus": 500,
+    "other_dimension_penalty": 200,
+    "distance_cap": 400,
+    "retaliate_nearby_attackers_during_chase": false
+  },
+  "phase1": {
+    "melee_band": [
+      1.8,
+      3
+    ],
+    "leave_band_distance": 4,
+    "combo_range": 3.5,
+    "single_range": 3.4,
+    "gap_after_attack_ticks": [
+      10,
+      20
+    ],
+    "combo_cooldown_ticks": 400,
+    "first_combo_after_aggro_ticks": 400,
+    "combo_no_repeat": true,
+    "combo_step_per_hit": 0.3,
+    "combo_step_max": 1.5,
+    "single_weights": {
+      "jab_left": 30,
+      "cross_right": 25,
+      "uppercut": 15,
+      "roundhouse_kick": 15,
+      "front_kick": 15
+    },
+    "force_front_kick_below": 1.6,
+    "uppercut_airborne_mult": 3,
+    "roundhouse_offaxis_mult": 3,
+    "offaxis_deg": 45,
+    "max_same_single_in_row": 2,
+    "combo_recover_damage_mult": 1.25,
+    "block": {
+      "chance": 0.25,
+      "cooldown_ticks": 160,
+      "duration_ticks": [
+        20,
+        30
+      ],
+      "front_arc_deg": 60,
+      "damage_mult": 0.2
+    },
+    "dodge": {
+      "chance": 0.3,
+      "cooldown_ticks": 120,
+      "distance": 2.5,
+      "iframe_s": [
+        0.0833,
+        0.35
+      ]
+    },
+    "unreachable": {
+      "detect_ticks": 40,
+      "height_threshold": 3,
+      "projectile_immunity_after_ticks": 100,
+      "regen_hp_per_s": 2,
+      "break_blocks": false,
+      "airborne_reach": false
+    },
+    "path_malus": {
+      "WATER": 8,
+      "LAVA": 8,
+      "DAMAGE_FIRE": 0,
+      "DANGER_FIRE": 0,
+      "POWDER_SNOW": 8,
+      "DAMAGE_OTHER": 8,
+      "FENCE": -1,
+      "UNPASSABLE_RAIL": 0,
+      "DOOR_WOOD_CLOSED": -1,
+      "LEAVES": 0
+    },
+    "turn_deg_per_tick": 20,
+    "commit_turn_deg_per_tick": 4,
+    "commit_window_ticks": 6
+  },
+  "phase_change_1": {
+    "length_ticks": 112,
+    "kneel_ticks": [
+      7,
+      52
+    ],
+    "liftoff_tick": 69,
+    "ascent_blocks": 50,
+    "ascent_ticks": 60,
+    "apex_tick": 129,
+    "phase2_start_tick": 130,
+    "boss_bar_refill_ticks": [
+      69,
+      129
+    ]
+  },
+  "phase2": {
+    "orbit_center_lerp": 0.1,
+    "lookahead_s": 0.5,
+    "max_accel_per_tick": 1.2,
+    "max_turn_deg_per_tick": 12,
+    "pitch_clamp_deg": 35,
+    "min_clearance": 6,
+    "max_above_target": 40,
+    "obstruction_ray": 6,
+    "obstruction_raise": 4,
+    "obstruction_raise_max": 16,
+    "pass_laps": 1.5,
+    "pass_seconds": [
+      10,
+      16
+    ],
+    "hover_between_passes_s": [
+      1,
+      2
+    ],
+    "orbit_no_repeat_last": 2,
+    "transit_speed": 14,
+    "first_pass_descend_s": 3,
+    "orbits": {
+      "O1_halo": {
+        "shape": "circle",
+        "R": 16,
+        "h": 14,
+        "v": 9,
+        "dir": "CCW",
+        "anim": "fly_orbit"
+      },
+      "O2_wide_reverse_halo": {
+        "shape": "circle",
+        "R": 24,
+        "h": 20,
+        "v": 11,
+        "dir": "CW",
+        "anim": "fly_orbit_right"
+      },
+      "O3_figure_eight": {
+        "shape": "lemniscate_bernoulli",
+        "a": 26,
+        "h": "16 + 3*sin(2θ)",
+        "v": 10,
+        "dir": "alternating",
+        "anim": "by_curvature"
+      },
+      "O4_tilted_dipping_ellipse": {
+        "shape": "ellipse",
+        "a": 28,
+        "b": 14,
+        "h": "13 + 7*sin(θ)",
+        "v": 12,
+        "dir": "CCW",
+        "anim": "fly_orbit"
+      },
+      "O5_trefoil_strafe": {
+        "shape": "r = 10 + 12*abs(cos(1.5θ))",
+        "h": 15,
+        "v": 10,
+        "dir": "CW",
+        "anim": "fly_orbit_right"
+      }
+    },
+    "laser": {
+      "interval_ticks": [
+        80,
+        120
+      ],
+      "no_laser_before_slam_ticks": 40,
+      "flyby_max_range": 40,
+      "flyby_slow_to": 0.35,
+      "hover_laser_chance": 0.6,
+      "single_vs_sweep": [
+        2,
+        1
+      ],
+      "beam_length": 48,
+      "beam_radius": 0.6,
+      "sweep_beam_length": 40,
+      "sweep_beam_radius": 0.75,
+      "muzzle_offset_fire_pose": {
+        "lateral": 0.75,
+        "up": 3.4,
+        "forward": 1.9
+      },
+      "turn_deg_per_tick_before_lock": 8,
+      "sweep_body_preyaw_deg": -14.4
+    },
+    "slam": {
+      "cooldown_ticks": 400,
+      "first_after_phase2_ticks": 400,
+      "hidden_target_cooldown_ticks": 200,
+      "hover_height": 10,
+      "position_max_ticks": 60,
+      "grounded_tolerance": 3,
+      "wait_for_grounded_ticks": 100,
+      "radius": 5,
+      "vertical": 3,
+      "kb_out": 1.2,
+      "kb_up": 0.5,
+      "ignores_los_in_radius": true,
+      "impact_lock_tick_in_tell": 19,
+      "planted_until_tick": 52,
+      "climb_blocks": 10,
+      "climb_end_tick": 60,
+      "crater": false,
+      "dive_ticks": [
+        23,
+        29
+      ],
+      "dive_ticks_note": "retimed ground_slam (approved Dec 11, 2026): impact pose at tick 30 = H; hang 0.5-0.8833 s"
+    },
+    "hidden": {
+      "detect_ticks": 60,
+      "search_no_path_ticks": 100,
+      "regen_after_ticks": 200,
+      "regen_hp_per_s": 2
+    },
+    "enable_aerial_melee": false,
+    "enable_dash_strike": false
+  },
+  "death": {
+    "length_ticks": 96,
+    "convulse_ticks": [
+      0,
+      32
+    ],
+    "max_height_before_fall": 20,
+    "fall_ticks": [
+      32,
+      68
+    ],
+    "begin_fade_tick": 72,
+    "remove_tick": 96
+  },
+  "spawn_intro": {
+    "length_ticks": 92,
+    "invulnerable": true,
+    "boss_bar_visible_tick_if_show_at_spawn": 57
+  },
+  "sync": {
+    "anim_transition_ticks": 2,
+    "trigger_offset_ticks": {
+      "combo_a": 22,
+      "combo_b": 24,
+      "combo_c": 20,
+      "laser_single": 20,
+      "laser_sweep": 20,
+      "slam": 20
+    }
+  },
+  "hit_ticks": {
+    "jab_left": [
+      7
+    ],
+    "cross_right": [
+      9
+    ],
+    "uppercut": [
+      10
+    ],
+    "roundhouse_kick": [
+      13
+    ],
+    "front_kick": [
+      10
+    ],
+    "melee_combo_chain": [
+      9,
+      21,
+      34,
+      50,
+      68,
+      88
+    ],
+    "combo_kick_chain": [
+      11,
+      26,
+      41,
+      56,
+      84
+    ],
+    "combo_rush_chain": [
+      5,
+      11,
+      17,
+      26,
+      39,
+      69
+    ],
+    "laser_attack": [
+      24
+    ],
+    "laser_single": [
+      18
+    ],
+    "laser_sweep": [
+      36
+    ],
+    "ground_slam": [
+      30
+    ],
+    "aerial_combo_string": [
+      8,
+      21,
+      35,
+      57
+    ],
+    "aerial_dash_strike": [
+      18
+    ],
+    "laser_aim_lock_tick": {
+      "laser_attack": 19,
+      "laser_single": 5,
+      "laser_sweep": 7
+    }
+  },
+  "hit_volumes": {
+    "punch": {
+      "fwd": 3,
+      "width": 2,
+      "y": [
+        1.5,
+        4.5
+      ],
+      "cone_deg": 45,
+      "kb": 0.5
+    },
+    "uppercut": {
+      "fwd": 2.6,
+      "width": 2,
+      "y": [
+        1,
+        5
+      ],
+      "cone_deg": 45,
+      "kb": 0.3,
+      "up": 0.6
+    },
+    "body_hook": {
+      "fwd": 2.6,
+      "width": 2,
+      "y": [
+        1,
+        3.5
+      ],
+      "cone_deg": 45,
+      "kb": 0.5
+    },
+    "front_kick": {
+      "fwd": 3.4,
+      "width": 1.6,
+      "y": [
+        0.5,
+        3
+      ],
+      "cone_deg": 35,
+      "kb": 1.2
+    },
+    "roundhouse": {
+      "radius": 3.4,
+      "arc_deg": 70,
+      "y": [
+        1.5,
+        4.5
+      ],
+      "kb": 0.9
+    },
+    "low_sweep": {
+      "radius": 3.2,
+      "arc_deg": 80,
+      "y": [
+        0,
+        1.2
+      ],
+      "kb": 0.6
+    },
+    "knee": {
+      "fwd": 2.2,
+      "width": 1.6,
+      "y": [
+        1,
+        3
+      ],
+      "kb": 0.7
+    },
+    "ground_finisher_ring": {
+      "radius": 3,
+      "center": "ground_impact (0.6 fwd)",
+      "airborne_avoid_height": 1,
+      "kb": 1
+    },
+    "dash_capsule": {
+      "radius": 1.2,
+      "length": 8
+    }
+  },
+  "combo_hit_volume_map": {
+    "melee_combo_chain": [
+      "punch",
+      "punch",
+      "punch",
+      "uppercut",
+      "roundhouse",
+      "front_kick"
+    ],
+    "combo_kick_chain": [
+      "front_kick",
+      "low_sweep",
+      "roundhouse",
+      "knee",
+      "ground_finisher_ring"
+    ],
+    "combo_rush_chain": [
+      "punch",
+      "punch",
+      "punch",
+      "punch",
+      "body_hook",
+      "ground_finisher_ring"
+    ]
+  },
+  "debug": {
+    "draw_hit_volumes": false
+  },
+  "decisions_2026_12_11": {
+    "armor": "ignore armor, keep enchantments (damage types tagged bypasses_armor only; bypasses_enchantments/effects/resistance NOT tagged)",
+    "non_player_mobs": "while no player has hit him, attack nearby non-Zuckerborg mobs with any phase abilities needed, then reset (health and phase progression NOT restored); never starts music or shows the boss bar; a player hit overrides immediately",
+    "target_lost": "chase them anywhere by re-tracing their recorded path, walking or flying; same portal for dimension changes; direct chase after death/respawn in the same dimension; no healing",
+    "dimension_change_without_portal": "travel to and through the portal that was taken to get to that dimension (portal route); no warp. Fallback if no portal recorded (designer choice): nearest portal of the right type within 128 blocks, else wait",
+    "target_logged_out": "wait until that player logs in again, or target another player if other players have hit him; if the original target logs back in, target them again; no timeout, no healing",
+    "chunk_loading": "always load exactly 9 chunks (3x3) around him for his whole lifetime; moves with him; re-registered after dimension change and restart; released only on death/removal",
+    "retimes_slam_and_finishers": "APPROVED; retime spec is the active plan; the Blockbench bot does NOT do them: the Mod Architect applies them to the GeckoLib animation JSON in the mod assets with tools/apply_retime.py and verifies with tools/verify_retime.py; code-drawn ring bridge removed",
+    "music_start": "only after a player hits the boss (firm rule); mob fights never start it",
+    "designer_defaults_not_ruled_on": [
+      "non_player_floor_hp = 1",
+      "boss bar shown from the first player hit",
+      "no block breaking",
+      "portal search radius 128 and wait if none found"
+    ],
+    "status": "final answers by Joshua, Dec 11, 2026"
+  },
+  "music": {
+    "enabled": true,
+    "sound_event": "zuckerwars:music.zuckerborg_grand_admiral",
+    "asset": "assets/zuckerwars/sounds/music/zuckerborg_grand_admiral_theme.ogg",
+    "track_length_s": 234.66,
+    "category": "MUSIC",
+    "start_rule": "first_player_hit_only",
+    "loop": true,
+    "restart_on_phase_change": false,
+    "radius_blocks": 800,
+    "stop_hysteresis_blocks": 840,
+    "falloff": {
+      "full_radius_blocks": 200,
+      "edge_radius_blocks": 800,
+      "edge_volume": 0.01,
+      "curve": "linear"
+    },
+    "falloff_options": [
+      "smooth",
+      "stepped"
+    ],
+    "half_distance_blocks": 500,
+    "edge_fade_start_blocks": 980,
+    "base_volume": 1,
+    "fade_in_ticks": 20,
+    "death_fade_ticks": 60,
+    "reset_fade_ticks": 60,
+    "unload_fade_ticks": 20,
+    "position_update_ticks": 10,
+    "client_timeout_ticks": 100,
+    "suppress_vanilla_music_while_audible": true,
+    "audible_threshold": 0.01,
+    "join_sync": "restart",
+    "join_sync_options": [
+      "restart",
+      "seek"
+    ],
+    "stop_on_reset": true,
+    "stop_on_wait_offline": true,
+    "follows_boss": true,
+    "key": "boss_uuid",
+    "mob_fight_starts_music": false,
+    "bar_shares_flag": "fightActive"
+  },
+  "mob_fight": {
+    "enabled": true,
+    "active_states": [
+      "DORMANT"
+    ],
+    "only_while_no_player_hit": true,
+    "detect_horizontal": 32,
+    "detect_vertical": 24,
+    "recheck_ticks": 20,
+    "clear_hysteresis_ticks": 60,
+    "leash_from_anchor": 64,
+    "hard_leash_reset": 72,
+    "retarget_min_ticks": 40,
+    "ignore_tag": "zuckerwars:grand_admiral_ignores",
+    "exclude": [
+      "Player",
+      "ArmorStand",
+      "zuckerwars:zuckerborg"
+    ],
+    "priority": {
+      "damaged_him_recent": 100,
+      "damaged_him_window_ticks": 100,
+      "attacking_him": 40,
+      "flying_or_ranged": 20,
+      "per_mob_within_5": 3,
+      "distance_weight": -1
+    },
+    "unhittable_skip": {
+      "no_damage_ticks": 400,
+      "skip_ticks": 600
+    },
+    "abilities": {
+      "locomotion_independent_of_phase": true,
+      "reachable_path_cost_max": 1.6,
+      "reachable_level_tolerance": 3,
+      "fly_if_unreachable_or_above": 12,
+      "laser_range": 40,
+      "slam_min_cluster": 3,
+      "slam_cluster_radius": 5,
+      "slam_single_mob_hp": 100,
+      "phase1_uses_phase2_clips_temporarily": true,
+      "separate_cooldown_set": true
+    },
+    "reset": {
+      "restores": [
+        "cancel attack",
+        "land or hover",
+        "clear temporaryFlight",
+        "return to anchor (home)",
+        "drop mob cooldown set; main cooldowns = spawn values",
+        "clear mob targets"
+      ],
+      "does_not_restore": [
+        "health",
+        "phase and phase-change state",
+        "stagger thresholds",
+        "attackers map",
+        "fightActive",
+        "music"
+      ]
+    },
+    "can_trigger_phase_change": false,
+    "music": "never",
+    "boss_bar": "never shown during mob fights",
+    "player_hit": "immediate override (no reset walk)",
+    "not_in_wait_offline": true
+  },
+  "boss_bar": {
+    "show_at": "first_player_hit",
+    "show_at_options": [
+      "first_player_hit",
+      "spawn"
+    ],
+    "hide_on_reset": true
+  },
+  "chase": {
+    "enabled": true,
+    "target_loss": "chase_anywhere",
+    "trail_chase_start_distance": 96,
+    "trail_chase_end_distance": 40,
+    "max_chase_distance": -1,
+    "breadcrumb": {
+      "sample_ticks": 20,
+      "sample_distance": 4,
+      "collinear_tolerance": 1.5,
+      "max_nodes": 4096,
+      "saved_recent_nodes": 1024,
+      "jump_height": 8,
+      "types": [
+        "NORMAL",
+        "JUMP",
+        "PORTAL_ENTRY",
+        "PORTAL_EXIT",
+        "GATEWAY_ENTRY",
+        "GATEWAY_EXIT",
+        "RESPAWN",
+        "DEATH",
+        "LOGOUT",
+        "LOGIN",
+        "DIM_JUMP"
+      ],
+      "never_trim": [
+        "PORTAL_ENTRY",
+        "PORTAL_EXIT",
+        "GATEWAY_ENTRY",
+        "GATEWAY_EXIT",
+        "RESPAWN",
+        "DEATH",
+        "LOGOUT",
+        "LOGIN",
+        "DIM_JUMP"
+      ],
+      "portal_detect_radius": 3,
+      "recorded_from": "first_player_hit",
+      "recorded_by": "server tick manager (SavedData), not the entity"
+    },
+    "follow": {
+      "join_radius": 48,
+      "lookahead_nodes": 24,
+      "lookahead_interval_ticks": 10,
+      "shortcuts": true,
+      "shortcut_max_deviation": 64,
+      "arrive_radius_fly": 2.5,
+      "arrive_radius_walk": 2
+    },
+    "leg_mode": {
+      "walk_max_length": 64,
+      "walk_cost_ratio_max": 1.6,
+      "walk_requires_ground_ends": true,
+      "fly_otherwise": true,
+      "nav_loaded_radius": 32,
+      "replan_ticks": 20
+    },
+    "speed": {
+      "fly_min_bps": 14,
+      "fly_max_bps": 40,
+      "fly_divisor": 6,
+      "ungenerated_cap_bps": 20
+    },
+    "phase1": {
+      "can_fly": true,
+      "land_within": 40,
+      "uses_phase2_flight_clips": true
+    },
+    "flight": {
+      "obstacle_probe": 8,
+      "stuck_ticks": 100,
+      "noclip_ticks": 60
+    },
+    "portal": {
+      "mode": "stand_then_teleport_to_recorded_exit",
+      "stand_ticks": 20,
+      "max_hops_per_600_ticks": 3
+    },
+    "no_portal_fallback": {
+      "mode": "portal_route",
+      "recorded_portal": "portal/gateway node where the player entered the boss current dimension, other side in the target dimension; else the portal used to enter the boss current dimension",
+      "search_radius": 128,
+      "search_interval_ticks": 200,
+      "search_generated_chunks_only": true,
+      "no_portal_found": "wait_at_position",
+      "designer_choice_note": "fallback (nearest portal within 128, else wait) is the designer choice; Joshua decided the portal route itself"
+    },
+    "death": {
+      "mode": "go_to_death_pos_then_direct_chase_to_respawn_same_dimension; respawn in another dimension uses the portal route",
+      "wait_at_death_pos": true
+    },
+    "logout": {
+      "mode": "wait_or_target_next_attacker",
+      "prefer_original_target": true,
+      "switch_back_on_login": true,
+      "other_attacker_required": "online, alive, not creative/spectator, has hit him",
+      "timeout": "none",
+      "heal": false,
+      "record_write_ticks": 100
+    },
+    "multi_attacker": "chase_primary_only",
+    "chunk_tickets": {
+      "enabled": true,
+      "shape": "3x3",
+      "chunks": 9,
+      "offsets": "dx,dz in {-1,0,1} around the boss chunk",
+      "always_loaded": true,
+      "states": "all (whole lifetime)",
+      "entity_ticking": true,
+      "ticket": "NeoForge TicketController zuckerwars:grand_admiral, forceChunk(level, bossUuid, cx, cz, add, flag) per chunk",
+      "flag_26_2": false,
+      "flag_26_2_note": "26.2: both flag values are entity-ticking; false = no natural spawning",
+      "flag_1_21_1": true,
+      "flag_1_21_1_note": "1.21.1: true selects neoforge:entity_ticking",
+      "move_with_boss": true,
+      "reregister_after": [
+        "dimension_change",
+        "server_restart_or_world_load"
+      ],
+      "release_on": [
+        "death",
+        "removal"
+      ],
+      "owner": "boss UUID",
+      "note": "exactly 9 entity-ticking chunks per boss for its whole lifetime"
+    },
+    "break_blocks": false,
+    "heal_during_chase": false,
+    "music": "follows the boss (keyed by UUID); never stops during chase or portal hops except the dimension STOP/START"
+  },
+  "retime": {
+    "approved": true,
+    "date": "2026-12-11",
+    "handoff": "BLOCKBENCH_RETIME_HANDOFF.md",
+    "plan": "tools/retime_plan.json",
+    "hits": {
+      "ground_slam": {
+        "H": 30,
+        "impact_s": 1.5,
+        "old_impact_s": 1.1167
+      },
+      "combo_kick_chain_5": {
+        "H": 84,
+        "impact_s": 4.2,
+        "old_impact_s": 3.7833
+      },
+      "combo_rush_chain_6": {
+        "H": 69,
+        "impact_s": 3.45,
+        "old_impact_s": 2.9167
+      },
+      "melee_combo_chain_6": {
+        "H": 88,
+        "impact_s": 4.4,
+        "old_impact_s": 4.1833
+      }
+    },
+    "marker_shifts": 14,
+    "code_side_ring_bridge": false,
+    "hit_ticks_unchanged": true,
+    "applied_by": "Minecraft Mod Architect, on the animation JSON in the mod assets (not the Blockbench bot)",
+    "bbmodel_retimed": false
+  },
+  "item3_stuck_teleport": {
+    "enabled": true,
+    "requires_fight_active": true,
+    "requires_target_is_attacker": true,
+    "cooldown_ticks": 400,
+    "cooldown_starts_at": "move_tick",
+    "max_radius_blocks": 10,
+    "stuck_detection": {
+      "window_ticks": 60,
+      "min_progress_blocks": 2,
+      "applies_when_dist_gt_blocks_melee": 5,
+      "applies_when_dist_gt_ring_radius_plus_blocks_flight": 8,
+      "physical_stuck_window_ticks": 40,
+      "physical_stuck_min_move_blocks": 0.5,
+      "path_fail_consecutive_replans": 3,
+      "path_fail_end_tolerance_blocks": 3,
+      "flight_blocked_ticks": 40,
+      "ineligible_states": [
+        "ATTACK",
+        "STAGGER",
+        "STAGGER_FALL",
+        "PHASE_CHANGE",
+        "PHASE3_TRANSITION",
+        "DEATH",
+        "SPAWN_INTRO",
+        "PORTAL_BUILD",
+        "PORTAL_WALK",
+        "TELEPORT",
+        "WAIT_OFFLINE",
+        "MOB_FIGHT"
+      ],
+      "order_in_melee_mode": [
+        "UNSTICK_HOP x2",
+        "TELEPORT"
+      ],
+      "order_in_flight_or_path_fail": [
+        "TELEPORT",
+        "dragon reroute / v2 noclip fallback"
+      ]
+    },
+    "sampling": {
+      "max_candidates": 48,
+      "directed_candidates": 24,
+      "directed_cone_half_deg": 45,
+      "directed_dist_blocks": [
+        5,
+        10
+      ],
+      "directed_dy_blocks": [
+        -4,
+        6
+      ],
+      "uniform_sphere_candidates": 24,
+      "line_probe_step_blocks": 1,
+      "aabb_width_blocks": 1.6,
+      "aabb_height_blocks": 5,
+      "aabb_inflate_blocks": 0.1,
+      "reject_any_fluid_in_aabb": true,
+      "reject_blocks": [
+        "cactus",
+        "sweet_berry_bush",
+        "powder_snow",
+        "zuckerwars:boss_portal",
+        "fire",
+        "soul_fire",
+        "cobweb"
+      ],
+      "floor_required_modes": [
+        "P1 ground",
+        "P3 MELEE",
+        "MOB_FIGHT ground"
+      ],
+      "floor_scan_down_blocks": 6,
+      "floor_requires_sturdy_up_face": true,
+      "flight_allowed_modes": [
+        "P2",
+        "P3 FLIGHT",
+        "P1 temporaryFlight",
+        "ELYTRA_CHASE"
+      ],
+      "flight_min_clearance_below_blocks": 0,
+      "min_dist_from_target_blocks": 2.5,
+      "min_move_blocks": 3,
+      "y_margin_from_build_limits_blocks": [
+        1,
+        6
+      ],
+      "require_chunk_loaded": true,
+      "require_inside_world_border": true,
+      "must_improve_target_dist_by_blocks": 1,
+      "or_gain_los": true,
+      "score": {
+        "per_block_closer_to_target": 1,
+        "los_bonus": 8,
+        "ground_path_ok_bonus": 6,
+        "ground_path_test_top_n": 5,
+        "dy_penalty_per_block": 0.25
+      },
+      "retry_if_none_ticks": 20,
+      "max_retries": 3
+    },
+    "animation": {
+      "clip": "teleport_blink",
+      "clip_length_ticks": 8,
+      "provisional": false,
+      "blink_out_vfx_tick": 3,
+      "move_tick": 4,
+      "blink_in_vfx_tick": 4,
+      "end_tick": 8,
+      "revalidate_at_move_tick": true,
+      "damage_immune_ticks": [
+        3,
+        5
+      ],
+      "no_attacks_ticks": [
+        0,
+        8
+      ],
+      "snap_face_target_at_move_tick": true,
+      "sound": "minecraft:entity.enderman.teleport",
+      "sound_pitch": 0.6,
+      "vfx_out": "zuckerwars:teleport_blink_out",
+      "vfx_in": "zuckerwars:teleport_blink_in",
+      "controller": "overlay"
+    }
+  },
+  "item4_phase3": {
+    "max_hp": 500,
+    "transition": {
+      "clip": "phase3_transition",
+      "clip_length_ticks": 72,
+      "provisional": false,
+      "invulnerable_ticks": [
+        0,
+        72
+      ],
+      "hover_still": true,
+      "cancel_attack_and_projectiles_tick": 0,
+      "burst_vfx_tick": 20,
+      "bar_refill_ticks": [
+        50,
+        90
+      ],
+      "phase3_start_tick": 43,
+      "end_tick": 100,
+      "health_set_tick": 43,
+      "attacker_recorded_when_invulnerable": true,
+      "non_player_damage_can_trigger": false,
+      "burst_tick": 43,
+      "end_tick_clip": 72,
+      "bar_refill_end_tick": 67,
+      "note": "ANIMATIONS_UPDATE2.md: phase3_burst marker t43, clip end t72"
+    },
+    "regen": {
+      "hp": 10,
+      "interval_ticks": 600,
+      "first_at_ticks_after_phase3_start": 600,
+      "applies_in_all_p3_states": true,
+      "paused_states": [
+        "DEATH"
+      ],
+      "cap_hp": 500
+    },
+    "modes": {
+      "start_mode": "FLIGHT",
+      "melee_dwell_ticks": [
+        100,
+        160
+      ],
+      "flight_dwell_ticks": [
+        120,
+        200
+      ],
+      "min_dwell_ticks": 30,
+      "flight_to_melee_after_flight_attacks": 2,
+      "early_flight_to_melee": {
+        "target_within_blocks": 10,
+        "for_ticks": 20,
+        "target_grounded_max_above_ground_blocks": 3,
+        "min_flight_dwell_ticks": 60
+      },
+      "early_melee_to_flight": {
+        "target_farther_than_blocks": 16,
+        "for_ticks": 20,
+        "or_target_above_reach_blocks": 6,
+        "or_path_fail_replans": 2
+      },
+      "switch_never_during": [
+        "ATTACK",
+        "STAGGER_FALL",
+        "TELEPORT",
+        "PORTAL_BUILD"
+      ],
+      "flight_to_melee_entry": "swoop landing (fly_swoop, lands instead of climbing) or straight descent 1.2 bpt",
+      "melee_to_flight_entry": "fly_start then climb 0.6 bpt to the nearest inner node"
+    },
+    "melee_mode": {
+      "speed_multiplier": 1.6,
+      "speed_modifier_id": "zuckerwars:p3_melee_speed",
+      "speed_modifier_op": "ADD_MULTIPLIED_BASE",
+      "speed_modifier_amount": 0.6,
+      "turn_deg_per_tick": 24,
+      "commit_turn_deg_per_tick": 4,
+      "commit_window_ticks": 6,
+      "single_gap_ticks": [
+        6,
+        12
+      ],
+      "combo_cooldown_ticks": 240,
+      "single_weights": {
+        "jab_left": 30,
+        "cross_right": 25,
+        "uppercut": 15,
+        "roundhouse_kick": 15,
+        "front_kick": 15
+      }
+    },
+    "dragon_graph": {
+      "anchor": "C = target pos smoothed, C += (target - C) * 0.1 per tick (v2 orbit_center_lerp)",
+      "reanchor_ticks": 20,
+      "random_rotation_per_hold_pass": true,
+      "rings": [
+        {
+          "name": "inner",
+          "nodes": 6,
+          "radius_blocks": 14,
+          "height_blocks": 8
+        },
+        {
+          "name": "middle",
+          "nodes": 10,
+          "radius_blocks": 24,
+          "height_blocks": 12
+        },
+        {
+          "name": "outer",
+          "nodes": 12,
+          "radius_blocks": 36,
+          "height_blocks": 18
+        }
+      ],
+      "altitude_clamp": "y = clamp(C.y + h, groundY(MOTION_BLOCKING) + 6, min(C.y + 40, maxBuildHeight - 8))",
+      "edges": "ring neighbours (both directions) + each node to the 2 angularly nearest nodes on each adjacent ring",
+      "edge_cost": "euclidean blocks; +1000 if the boss AABB sweep is blocked",
+      "node_blocked_test": "boss AABB inflated 1.0 at node collides, or fluid",
+      "replan_min_ticks": 10,
+      "arrive_radius_blocks": 3
+    },
+    "hold": {
+      "ring": "middle",
+      "speed_bps": 18,
+      "turn_deg_per_tick": 9,
+      "direction": "random CW/CCW per pass",
+      "max_ticks": 100
+    },
+    "strafe": {
+      "standoff_blocks": [
+        24,
+        32
+      ],
+      "height_above_target_blocks": [
+        8,
+        14
+      ],
+      "speed_bps": 14,
+      "turn_deg_per_tick": 10,
+      "face_target": true,
+      "clip_if_sideways_gt_deg": 45,
+      "clip": "orbit_strafe",
+      "approach_max_ticks": 60
+    },
+    "charge": {
+      "clip": "fly_charge",
+      "clip_length_ticks": 40,
+      "provisional": false,
+      "line_up_dist_blocks": 19.2,
+      "line_up_max_ticks": 60,
+      "windup_ticks": [
+        0,
+        7
+      ],
+      "direction_lock_tick": 8,
+      "dash_ticks": [
+        8,
+        28
+      ],
+      "dash_speed_bps": 32,
+      "dash_speed_bpt": 1.6,
+      "turn_deg_per_tick_during_dash": 0,
+      "hit_tick": 20,
+      "hit_volume": {
+        "type": "capsule",
+        "from": "pos(H-2)",
+        "to": "pos(H+2)",
+        "radius_blocks": 1.75
+      },
+      "overshoot_blocks": 12.8,
+      "decel_ticks": [
+        28,
+        40
+      ],
+      "kb": 1.4,
+      "kb_up": 0.4,
+      "align_tolerance_deg": 5
+    },
+    "swoop": {
+      "clip": "fly_swoop_charge",
+      "clip_length_ticks": 48,
+      "provisional": false,
+      "start_above_target_blocks": [
+        12,
+        16
+      ],
+      "start_behind_blocks": 16,
+      "target_lock_tick": 6,
+      "curve": "quadratic Bezier S->C->E over ticks 12..36, C chosen so the curve bottoms at lockPos-0.5 at u=0.5 (H=24)",
+      "peak_speed_bps": 36,
+      "turn_deg_per_tick": 4,
+      "hit_tick": 24,
+      "hit_volume": {
+        "type": "sphere",
+        "radius_blocks": 2,
+        "vertical_blocks": 2.5,
+        "center": "boss chest"
+      },
+      "kb": 1,
+      "kb_up": 0.6,
+      "landing_variant_for_mode_switch": true,
+      "contact_window": [
+        18,
+        32
+      ]
+    },
+    "flying_attack": {
+      "interval_ticks": [
+        40,
+        60
+      ],
+      "rule": "nextFlightAttackAt = max(lastStart + rand(40..60), lastEnd + 10)",
+      "retry_if_approach_fails_ticks": 10
+    },
+    "attack_table": {
+      "bolt_flyby": {
+        "clip": "laser_attack",
+        "weight": 30,
+        "cooldown_ticks": 0,
+        "release_tick": 24,
+        "aim_lock_tick": 19,
+        "bolts": 2,
+        "pattern": "STRAFE",
+        "damage_kind": "ranged"
+      },
+      "swoop": {
+        "clip": "fly_swoop_charge",
+        "weight": 25,
+        "cooldown_ticks": 100,
+        "hit_tick": 24,
+        "pattern": "SWOOP",
+        "damage_kind": "melee"
+      },
+      "charge": {
+        "clip": "fly_charge",
+        "weight": 20,
+        "cooldown_ticks": 120,
+        "hit_tick": 20,
+        "pattern": "CHARGE",
+        "damage_kind": "melee"
+      },
+      "bolt_single": {
+        "clip": "laser_charge_tell+laser_single",
+        "weight": 15,
+        "cooldown_ticks": 80,
+        "trigger_offset_ticks": 20,
+        "release_tick": 18,
+        "aim_lock_tick": 5,
+        "pattern": "HOVER",
+        "damage_kind": "ranged"
+      },
+      "laser_sweep": {
+        "clip": "laser_charge_tell+laser_sweep",
+        "weight": 10,
+        "cooldown_ticks": 200,
+        "trigger_offset_ticks": 20,
+        "hit_tick": 36,
+        "aim_lock_tick": 7,
+        "pattern": "HOVER",
+        "damage_kind": "ranged_beam"
+      },
+      "slam": {
+        "clip": "slam_tell+ground_slam",
+        "weight": 20,
+        "cooldown_ticks": 300,
+        "trigger_offset_ticks": 20,
+        "hit_tick": 30,
+        "impact_lock_tick_in_tell": 19,
+        "requires_target_grounded": true,
+        "pattern": "SLAM_POSITION",
+        "damage_kind": "melee"
+      },
+      "no_repeat_same_attack": true
+    },
+    "vfx_hooks": {
+      "color_primary_hex": "#7FD8FF",
+      "color_core_hex": "#E6F9FF",
+      "names": [
+        "zuckerwars:p3_aura_light_blue",
+        "zuckerwars:p3_transition_burst",
+        "zuckerwars:p3_trail_light_blue",
+        "zuckerwars:p3_bolt_light_blue",
+        "zuckerwars:p3_swoop_streak",
+        "zuckerwars:p3_charge_tell_line",
+        "zuckerwars:p3_charge_mach_cone",
+        "zuckerwars:p3_regen_pulse"
+      ],
+      "fx_controller_loop": "fx_aura_phase3 (if the Blockbench bot adds it; else fx_aura_phase2 + p3_aura_light_blue tint)",
+      "anchors": [
+        "vfx_hand_left",
+        "vfx_hand_right",
+        "vfx_foot_left",
+        "vfx_foot_right",
+        "vfx_thrusters",
+        "vfx_chest_core"
+      ],
+      "anchor_names_provisional": true
+    }
+  },
+  "item5_melee_combo": {
+    "combo_start_max_dist_blocks": 5,
+    "combo_start_max_dy_blocks": 3,
+    "dist_measure": "horizontal center to center",
+    "combo_cooldown_ticks": 240,
+    "cooldown_starts_at": "combo clip end",
+    "first_combo_after_aggro_ticks": 240,
+    "tell_close_in_to_blocks": 2.6,
+    "tell_close_in_bpt": 0.25,
+    "tell_close_in_bpt_p3": 0.4,
+    "combo_step_per_hit_blocks": 0.3,
+    "combo_step_max_blocks": 2.5,
+    "single_range_blocks": 3.4,
+    "singles_use_combo_cooldown": false,
+    "singles_reset_combo_cooldown": false,
+    "combo_priority_over_single_when_ready": true,
+    "post_combo_gap_ticks": 20,
+    "gap_after_single_ticks_p1": [
+      10,
+      20
+    ],
+    "gap_after_single_ticks_p3": [
+      6,
+      12
+    ],
+    "max_landed_hits_per_combo_per_target": 3
+  },
+  "item6_melee_close": {
+    "stop_distance_blocks": 1.8,
+    "in_range_band_blocks": [
+      1.8,
+      3
+    ],
+    "repath_ticks": 5,
+    "repath_if_target_moved_blocks": 1,
+    "stuck": {
+      "window_ticks": 40,
+      "min_improve_blocks": 1,
+      "only_if_dist_gt_blocks": 3
+    },
+    "unstick_hop": {
+      "up_blocks": [
+        4,
+        8,
+        12
+      ],
+      "back_blocks": 3,
+      "side_angle_deg": [
+        0,
+        45,
+        -45
+      ],
+      "hop_ticks": 12,
+      "up_bpt": 0.33,
+      "back_bpt": 0.25,
+      "hover_after_ticks": 10,
+      "approach_fly_max_ticks": 40,
+      "approach_fly_bps": 10,
+      "success_if_dist_lt_best_minus_blocks": 1,
+      "max_hops": 3,
+      "max_hops_window_ticks": 200,
+      "after_max": "TELEPORT if ready, else v2 UNREACHABLE",
+      "clip_up": "fly_start",
+      "clip_hold": "hover_idle",
+      "clip_approach": "fly_fast"
+    },
+    "return_to_melee_within_blocks": 10,
+    "leave_melee_beyond_blocks": 16,
+    "leave_melee_after_ticks": 20,
+    "min_mode_dwell_ticks": 40
+  },
+  "item7_elytra_chase": {
+    "start_range_blocks": 150,
+    "only_attackers": true,
+    "target_score_bonus": 300,
+    "keep_dist_blocks": 3,
+    "max_dist_blocks": 5,
+    "lead_ticks": 10,
+    "offset": "behind-above 2 blocks",
+    "max_speed_bps_p1_p2": 40,
+    "max_speed_bps_p3": 40,
+    "accel_bpt_per_tick": 0.25,
+    "speed_over_target_bps": 4,
+    "turn_deg_per_tick": 15,
+    "turn_deg_per_tick_p3": 20,
+    "end_if_not_gliding_ticks": 10,
+    "end_if_beyond_blocks": 150,
+    "end_if_beyond_ticks": 40,
+    "after_end": "resume phase combat vs that attacker (no reset)",
+    "attacks": {
+      "aerial_combo_string": {
+        "weight": 60,
+        "hit_ticks": [
+          8,
+          21,
+          35,
+          57
+        ],
+        "tell": "aerial_combo_string_tell",
+        "tell_ticks": 20
+      },
+      "melee_combo_chain": {
+        "weight": 40,
+        "hit_ticks": [
+          9,
+          21,
+          34,
+          50,
+          68,
+          88
+        ],
+        "tell": "melee_combo_chain_tell",
+        "tell_ticks": 22
+      },
+      "combo_cooldown_ticks": 240,
+      "air_slam": {
+        "clip": "ground_slam",
+        "hit_tick": 30,
+        "no_dive_translation": true,
+        "requires_above_target_blocks": [
+          2,
+          5
+        ],
+        "requires_horizontal_within_blocks": 5,
+        "radius_blocks": 3.5,
+        "kb_down": 0.8,
+        "cooldown_ticks": 160
+      },
+      "singles": [
+        "jab_left",
+        "cross_right",
+        "uppercut"
+      ],
+      "single_range_blocks": 3.4,
+      "single_gap_ticks": [
+        10,
+        20
+      ],
+      "keep_velocity_matching_during_attacks": true
+    },
+    "stagger": {
+      "hits_needed": 3,
+      "counter": "per attacker (AttackerRecord.elytraHits)",
+      "hit_counts_if": "responsible player isFallFlying at hit AND AABB-to-AABB distance <= 5.0 AND hurt accepted",
+      "window_ticks": 200,
+      "reset_on": [
+        "window expiry",
+        "player not gliding for 20 ticks",
+        "stagger fires",
+        "phase change",
+        "boss teleports"
+      ],
+      "duration_ticks": 40,
+      "clip": "stagger_fall_tumble",
+      "clip_length_ticks": 40,
+      "fall_ticks": [
+        0,
+        21
+      ],
+      "recover_ticks": [
+        30,
+        40
+      ],
+      "cancel_attack": true,
+      "start_velocity": "horizontal x0.3, vy = -0.2 bpt, gravity on",
+      "no_fall_damage": true,
+      "abort_if_y_below_min_build_plus_blocks": 10,
+      "immunity_after_ticks": 200,
+      "hits_during_immunity_count": false,
+      "damage_taken_mult_during_stagger": 1,
+      "ground_contact_tick": 21,
+      "recovered_tick": 35,
+      "takeoff_tick": 37
+    }
+  },
+  "item9_dragon_pathing": {
+    "enter_within_blocks": 100,
+    "exit_beyond_blocks": 116,
+    "exit_after_ticks": 40,
+    "applies_to": [
+      "P2 combat flight",
+      "P3 FLIGHT",
+      "P1 temporaryFlight (approach only, lands within 40)",
+      "ELYTRA_CHASE excluded (own steering)"
+    ],
+    "beyond": "v2 breadcrumb trail + fly (path following always flies)",
+    "p2_graph": {
+      "rings": [
+        {
+          "name": "inner",
+          "nodes": 4,
+          "radius_blocks": 16,
+          "height_blocks": 10
+        },
+        {
+          "name": "middle",
+          "nodes": 8,
+          "radius_blocks": 28,
+          "height_blocks": 16
+        },
+        {
+          "name": "outer",
+          "nodes": 12,
+          "radius_blocks": 44,
+          "height_blocks": 22
+        }
+      ],
+      "hold_uses_v2_orbits": [
+        "O1_halo",
+        "O2_wide_reverse_halo",
+        "O3_figure_eight",
+        "O4_tilted_dipping_ellipse",
+        "O5_trefoil_strafe"
+      ],
+      "cruise_speed_bps": 12,
+      "turn_deg_per_tick": 6,
+      "strafe_speed_bps": 10,
+      "strafe_turn_deg_per_tick": 8,
+      "patterns": [
+        "HOLD",
+        "STRAFE (laser_attack)",
+        "HOVER (laser_single/sweep)",
+        "SLAM_POSITION"
+      ]
+    },
+    "p3_graph": "item4_phase3.dragon_graph",
+    "approach_from_100": "A* to nearest outer node, cruise speed, then pattern picker",
+    "trail_chase_start_distance_override_blocks": 116,
+    "trail_chase_end_distance_override_blocks": 100
+  },
+  "item11_attack_timing": {
+    "face_before_attack": {
+      "turn_deg_per_tick": {
+        "p1_ground": 20,
+        "p2_flight": 12,
+        "p3_melee": 24,
+        "p3_flight": 15,
+        "elytra": 20
+      },
+      "align_tolerance_deg": {
+        "melee_single_combo": 10,
+        "roundhouse_arc": 20,
+        "slam": 30,
+        "projectile_beam": 5,
+        "charge": 5
+      },
+      "align_max_ticks": 20,
+      "on_align_timeout": "cancel pick, no cooldown consumed, re-evaluate next tick",
+      "commit_turn_deg_per_tick": 4,
+      "commit_window_ticks": 6
+    },
+    "projectile": {
+      "entity": "zuckerwars:admiral_bolt",
+      "applies_to": [
+        "laser_attack (fly-by)",
+        "laser_single",
+        "p3 bolt attacks"
+      ],
+      "beam_stays_hitscan": [
+        "laser_sweep"
+      ],
+      "speed_bps": {
+        "p1": [
+          15,
+          25
+        ],
+        "p2": [
+          20,
+          32
+        ],
+        "p3": [
+          26,
+          40
+        ]
+      },
+      "speed_rule": "speed = clamp(min + (dist/48) * (max - min), min, max)",
+      "lead_fraction": {
+        "p1": 0,
+        "p2": 0.5,
+        "p3": 0.75
+      },
+      "lead_rule": "t = dist/speed; aim = pos + v_avg5 * t * lead; recompute t once with new aim",
+      "velocity_avg_ticks": 5,
+      "lead_min_target_speed_bpt": 0.1,
+      "lead_max_offset_blocks": 8,
+      "radius_blocks": 0.6,
+      "gravity": 0,
+      "stopped_by_blocks": true,
+      "breaks_blocks": false,
+      "lifetime_rule": "ceil(64 / speed * 20) + 10 ticks",
+      "release_tick": "the attack's old H"
+    },
+    "damage_roll": {
+      "p1_hp": [
+        6,
+        10
+      ],
+      "p2_hp": [
+        10,
+        14
+      ],
+      "p3_hp": [
+        14,
+        18
+      ],
+      "rule": "base = min + (max - min) * u, round to nearest 0.5",
+      "u_full": "uniform[0,1): singles, projectiles, laser_sweep, elytra singles",
+      "u_upper": "uniform[0.5,1): finishers, slam, air_slam, swoop, charge",
+      "u_lower": "uniform[0,0.5): non-finisher combo hits",
+      "phase_sampled_at": "hit tick (projectiles: release tick)",
+      "mob_fight_uses_difficulty": false
+    },
+    "difficulty": {
+      "peaceful_mult": 0,
+      "peaceful_attacks_players": false,
+      "easy_mult": 0.75,
+      "normal_mult": 1,
+      "hard_mult": 1.25,
+      "apply": "final = roll * mult before vanilla armor/enchant math",
+      "damage_type_scaling": "never",
+      "vanilla_scale_check": "assert !source.scalesWithDifficulty() for all zuckerwars:zuckerborg_* types (GameTest)"
+    },
+    "armor": {
+      "melee_penetration_pct": 0.4,
+      "ranged_penetration_pct": 0,
+      "melee_types": [
+        "zuckerwars:zuckerborg_strike",
+        "zuckerwars:zuckerborg_shockwave"
+      ],
+      "ranged_types": [
+        "zuckerwars:zuckerborg_laser"
+      ],
+      "remove_bypasses_armor_tag": true,
+      "formula": "f = 2 + T/4; g = clamp(A - D/f, 0.2A, 20); h = modifyArmorEffectiveness(g/25); D_armor = D * (1 - (1 - pen) * h); then vanilla Resistance and Protection",
+      "implementation": "NeoForge LivingIncomingDamageEvent.addReductionModifier(DamageContainer.Reduction.ARMOR, (c, r) -> r * (1 - pen)) for melee types",
+      "armor_durability_loss": true,
+      "enchantments_apply": true
+    },
+    "hit_ticks_new": {
+      "teleport_move": 4,
+      "fly_charge": 20,
+      "fly_swoop": 20,
+      "air_slam": 30,
+      "stagger_none": null,
+      "laser_attack_release": 24,
+      "laser_single_release": 18,
+      "laser_sweep": 36
+    },
+    "hit_ticks_unchanged": "all v2 hit_ticks (melee, combos, slam 30, sweep 36) stay"
+  },
+  "item2_portal_pursuit": {
+    "notice_delay_ticks": 20,
+    "prep_turn_max_ticks": 10,
+    "origin_dist_front_blocks": 4,
+    "origin_search_radius_blocks": 16,
+    "build_ticks": 100,
+    "frame_ticks": [
+      0,
+      59
+    ],
+    "frame_blocks": 30,
+    "frame_ticks_per_block": 2,
+    "interior_ticks": [
+      60,
+      99
+    ],
+    "interior_blocks": 40,
+    "interior_ticks_per_block": 1,
+    "ready_tick": 100,
+    "clip": "portal_summon",
+    "clip_loop": true,
+    "clip_length_ticks": 40,
+    "provisional": false,
+    "walk_speed_bpt": 0.3,
+    "walk_max_ticks": 40,
+    "arrive_exit_walk_blocks": 3,
+    "arrive_exit_ticks": 10,
+    "reacquire": "target selection, then dragon pathing if <=100 else breadcrumbs",
+    "portal_cooldown_ticks": 100,
+    "damage_interrupts": false,
+    "phase_change_interrupts": true,
+    "max_builds_per_window": 3,
+    "builds_window_ticks": 1200,
+    "over_limit": "wait at origin until a slot frees",
+    "retarget_dimension_change_mid_build": "abort, cleanup, restart from tick 0 after 10 ticks for the new dimension (counts as a build)",
+    "target_returns_mid_build": "abort, cleanup, resume combat",
+    "target_logout_mid_build": "if another online attacker is in the boss dimension: abort and switch; else finish and WAIT_OFFLINE at the logout node",
+    "_cleanup_after_transit_ticks_fixed_in_code": 300,
+    "cleanup_on_abort": "immediately",
+    "cleanup_on_boss_death_or_discard": "immediately",
+    "orphan_cleanup_on_load_ticks": 20,
+    "lapis_drops": false,
+    "carved_blocks_restored": false,
+    "dest_chunk_ticket": "tick 0 to cleanup",
+    "replaces": [
+      "v2 chase.portal stand_then_teleport",
+      "v2 chase.no_portal_fallback",
+      "4x5 LapisPortal emergency portal"
+    ],
+    "keeps": [
+      "breadcrumb trail inside one dimension",
+      "return-to-overworld uses the same 7x10 portal"
+    ]
+  },
+  "laser_sweep_answer": {
+    "yaw_offset_magnitude_deg": 14.4,
+    "yaw_offset_linear_estimate_deg": 13.8,
+    "current_code_sign": "wrong (ray rotated to boss's left, visual beam is to his right)",
+    "correct_fix": "at aim lock, set body yaw = aimYaw - 14.4 deg; at H damage ray = lockedAim - origin with NO extra yRot; muzzle origins use visual yaw = bodyYaw + 14.4",
+    "single_check_at_H": true,
+    "wedge_rays_deg": [
+      -1.2,
+      0,
+      1.2
+    ],
+    "replaces_key": "phase2.laser.sweep_yaw_offset_deg -> phase2.laser.sweep_body_preyaw_deg = -14.4"
+  },
+  "_meta_update2": {
+    "merged": "2026-12-12",
+    "source": "/workspace/zuckerborg_grand_admiral_update2/ai_tuning_update2.json + ANIMATIONS_UPDATE2.md timings"
+  },
+  "update3_p2_landing": {
+    "grounded_ticks": 400,
+    "timeout_ticks": 300,
+    "land_distance_blocks": 3.5,
+    "approach_abort_ticks": 160,
+    "_note": "Phase 2: target on the ground (not flying/gliding) 400 t straight while he flies -> land ~3.5 blocks away, one melee combo (5-block close-in rules), take off when it ends or after timeout_ticks."
+  },
+  "update3_end_arrival": {
+    "delay_after_dragon_death_ticks": 220,
+    "storm_ticks": 300,
+    "cube_drop_height_blocks": 80,
+    "cube_descend_ticks": 160,
+    "cube_landed_ticks": 40,
+    "cube_shatter_ticks": 30,
+    "climb_out_ticks": 56,
+    "enderman_truce_ticks": 6000,
+    "_note": "Visual-only lightning (no fire/damage). The End has no weather, so no sky darkening; thunder comes from the bolts.",
+    "cube_shatter_burst_tick": 6,
+    "cube_hitbox_blocks": 4.5,
+    "climb_blend_to_guard_idle_ticks": 6
+  },
+  "update3_flight_cap": {
+    "max_fly_speed_bps": "config grand_admiral.max_fly_speed (default 40)",
+    "ramp_ticks": 20,
+    "decel": "immediate",
+    "mach_cone_above_bps": 30,
+    "_note": "Applies to every flight mode after the cruise ratio/preset; swoop and charge clips are cap-only (no ramp) so their timed hit windows stay intact.",
+    "cruise_speed_bps_default": 25,
+    "cruise_reference_bps": 14,
+    "_cruise_note": "Config grand_admiral.cruise_speed default 25 b/s (was 14). All designed flight speeds in this file are authored at 14 b/s and are multiplied by cruise/14 (x1.79 at 25), then limited by max_fly_speed (40)."
+  },
+  "_meta_update3": {
+    "date": "2026-12-13",
+    "config_authoritative": "Damage ranges (melee vs flying/ranged), per-phase HP, attack speed, cruise speed and max flying speed come from config/zuckerwars-common.toml (preset applied). The tuning 'damage' ranges and 'health' values are superseded for those."
+  },
+  "_meta_update3b": {
+    "date": "2026-12-13",
+    "changes": [
+      "cruise default 25 b/s",
+      "config_version 2 migrates cruise_speed 14 -> 25"
+    ]
+  }
+}
